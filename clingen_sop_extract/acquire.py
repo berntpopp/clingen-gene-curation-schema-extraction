@@ -39,11 +39,14 @@ def acquire_sop(
     """Ensure ``data/sop/<version>/raw/sop_<version>.pdf`` exists; write a manifest."""
     settings = settings or get_settings()
     pdf_path = settings.raw_pdf_path(version)
+    manifest_path = settings.manifest_path(version)
     pdf_path.parent.mkdir(parents=True, exist_ok=True)
 
+    downloaded = False
     if pdf_path.exists() and not force:
         logger.info("sop_pdf_cached", version=version, path=str(pdf_path))
     elif url:
+        downloaded = True
         logger.info("sop_pdf_download", version=version, url=url)
         with httpx.Client(timeout=settings.request_timeout_s, follow_redirects=True) as client:
             resp = client.get(url, headers={"User-Agent": settings.user_agent})
@@ -55,11 +58,20 @@ def acquire_sop(
         )
 
     digest = sha256_file(pdf_path)
+    # Preserve the original retrieval timestamp on cached re-runs (avoids spurious
+    # manifest diffs); only refresh it when we actually downloaded.
+    retrieved_at = datetime.now(UTC).isoformat()
+    if not downloaded and manifest_path.exists():
+        prior = json.loads(manifest_path.read_text(encoding="utf-8"))
+        if prior.get("sha256") == digest and prior.get("retrieved_at"):
+            retrieved_at = prior["retrieved_at"]
+            url = url or prior.get("url")
+
     source = SourceMeta(
         sop_version=version,
         url=url,
         sha256=digest,
-        retrieved_at=datetime.now(UTC).isoformat(),
+        retrieved_at=retrieved_at,
         title=f"ClinGen Gene-Disease Validity SOP {version}",
     )
 
@@ -68,7 +80,6 @@ def acquire_sop(
         "pdf_path": str(pdf_path.relative_to(settings.data_dir.parent)),
         "bytes": pdf_path.stat().st_size,
     }
-    manifest_path = settings.manifest_path(version)
     manifest_path.parent.mkdir(parents=True, exist_ok=True)
     manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     logger.info("sop_manifest_written", version=version, sha256=digest[:12])
