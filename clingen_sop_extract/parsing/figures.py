@@ -24,6 +24,7 @@ _CAPTION_RE = re.compile(
 )
 _VECTOR_DENSITY_THRESHOLD = 60  # pages with more vector drawings are figure pages
 _SKIP_PAGES = 2  # cover + table of contents
+_RUNNING_HEADER = "ClinGen Gene Curation SOP"
 
 
 def _is_matrix(label: str, caption: str) -> bool:
@@ -69,8 +70,9 @@ def detect_and_render(doc: fitz.Document, *, figures_dir: Path, dpi: int = 200) 
             )
 
     # Pass 2: caption-less dense-vector pages (matrices that embed their caption).
+    captured = set(captioned_pages)
     for pno in range(_SKIP_PAGES + 1, doc.page_count + 1):
-        if pno in captioned_pages:
+        if pno in captured:
             continue
         try:
             drawings = doc[pno - 1].get_drawings()
@@ -78,6 +80,7 @@ def detect_and_render(doc: fitz.Document, *, figures_dir: Path, dpi: int = 200) 
             drawings = []
         if len(drawings) >= _VECTOR_DENSITY_THRESHOLD:
             rect = doc[pno - 1].rect
+            captured.add(pno)
             figures.append(
                 Figure(
                     id=f"figure_p{pno:02d}_dense",
@@ -87,4 +90,39 @@ def detect_and_render(doc: fitz.Document, *, figures_dir: Path, dpi: int = 200) 
                     bbox=BBox(page=pno, x0=rect.x0, y0=rect.y0, x1=rect.x1, y1=rect.y1),
                 )
             )
+
+    # Pass 3: remaining pages carrying content raster images (worked examples,
+    # appendix pedigrees, GCI screenshots) so every figure gets rendered + described.
+    for pno in range(_SKIP_PAGES + 1, doc.page_count + 1):
+        if pno in captured:
+            continue
+        try:
+            has_image = bool(doc[pno - 1].get_images())
+        except Exception:
+            has_image = False
+        if has_image:
+            page_caption = _page_caption(doc[pno - 1].get_text("text"))
+            figures.append(
+                Figure(
+                    id=f"figure_p{pno:02d}_img",
+                    page=pno,
+                    caption=page_caption,
+                    image_path=render_page(pno),
+                    is_matrix=False,
+                )
+            )
     return figures
+
+
+def _page_caption(text: str) -> str | None:
+    """Best-effort caption for a content-image page: the nearest heading-like line."""
+    for raw in text.splitlines():
+        line = " ".join(raw.split())
+        if not line or line == _RUNNING_HEADER or line.isdigit():
+            continue
+        low = line.lower()
+        is_example = any(k in low for k in ("example", "pedigree", "appendix"))
+        is_short_heading = len(line) <= 70 and (line.rstrip().endswith(":") or line.istitle())
+        if is_example or is_short_heading:
+            return line.rstrip(":").strip()
+    return None

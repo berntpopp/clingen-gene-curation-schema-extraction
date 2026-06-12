@@ -129,53 +129,63 @@ def annotate_markdown(md_path: Path, figures: list[Figure]) -> int:
     """
     if not md_path.exists():
         return 0
-    by_label: dict[str, str] = {
-        fig.label.lower(): fig.description for fig in figures if fig.label and fig.description
-    }
-    if not by_label:
+
+    def norm(s: str) -> str:
+        return re.sub(r"[#*>\s]+", " ", s).strip().lower().rstrip(":. ").strip()
+
+    # Map every caption phrase / figure label -> (display title, description).
+    desc_by_key: dict[str, tuple[str, str]] = {}
+    for fig in figures:
+        if not fig.description:
+            continue
+        title = fig.label or (fig.caption or fig.id)
+        for key in (fig.label, fig.caption):
+            if key:
+                desc_by_key[norm(key)] = (title, fig.description)
+    if not desc_by_key:
         return 0
 
     lines = md_path.read_text(encoding="utf-8").splitlines()
 
-    def caption_label(line: str) -> str | None:
+    def caption_keys(line: str) -> set[str]:
         if _PLACEHOLDER_RE.search(line) or not line.lstrip().startswith(("#", "**")):
-            return None
+            return set()
+        keys = {norm(line)}
         m = _LABEL_RE.search(line)
-        return f"{m.group(1)} {m.group(2)}".lower() if m else None
+        if m:
+            keys.add(norm(f"{m.group(1)} {m.group(2)}"))
+        return keys
 
-    def lookahead_label(start: int, span: int = 4) -> str | None:
-        # Figures whose caption sits *below* the image (e.g. pedigrees).
+    def match(keys: set[str], used: set[str]) -> str | None:
+        return next((k for k in keys if k in desc_by_key and k not in used), None)
+
+    def lookahead(start: int, used: set[str], span: int = 4) -> str | None:
         seen = 0
         for line in lines[start + 1 :]:
             if not line.strip():
                 continue
-            label = caption_label(line)
-            if label:
-                return label
-            seen += 1
-            if seen >= span:
+            hit = match(caption_keys(line), used)
+            if hit:
+                return hit
+            if (seen := seen + 1) >= span:
                 break
         return None
 
-    current: str | None = None
+    current: set[str] = set()
     used: set[str] = set()
     replaced = 0
     out: list[str] = []
     for i, line in enumerate(lines):
-        label_above = caption_label(line)
-        if label_above:
-            current = label_above
+        keys = caption_keys(line)
+        if keys:
+            current = keys
         if _PLACEHOLDER_RE.search(line):
-            label = current if (current and current in by_label and current not in used) else None
-            if label is None:
-                ahead = lookahead_label(i)
-                label = ahead if (ahead and ahead in by_label and ahead not in used) else None
-            if label is not None:
+            key = match(current, used) or lookahead(i, used)
+            if key is not None:
+                title, desc = desc_by_key[key]
                 indent = line[: len(line) - len(line.lstrip())]
-                out.append(
-                    f"{indent}> **{label.title()} — description (auto-generated):** {by_label[label]}"
-                )
-                used.add(label)
+                out.append(f"{indent}> **{title} — description (auto-generated):** {desc}")
+                used.add(key)
                 replaced += 1
                 continue
         out.append(line)
