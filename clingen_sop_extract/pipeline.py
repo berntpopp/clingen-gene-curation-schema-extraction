@@ -38,7 +38,7 @@ def run_parse(
     )
 
     # Re-apply any committed vision figure descriptions so they survive re-parsing.
-    from clingen_sop_extract.extraction.describe import apply_sidecar
+    from clingen_sop_extract.extraction.describe import annotate_markdown, apply_sidecar
 
     applied = apply_sidecar(doc, version, settings=settings)
     if applied:
@@ -55,6 +55,10 @@ def run_parse(
     write_md = getattr(parser, "write_markdown", None)
     if callable(write_md):
         write_md(settings.raw_pdf_path(version), settings.markdown_path(version))
+        # Replace "picture omitted" placeholders with figure descriptions (from the sidecar).
+        n_md = annotate_markdown(settings.markdown_path(version), doc.figures)
+        if n_md:
+            logger.info("markdown_figures_annotated", version=version, count=n_md)
 
     logger.info("parse_done", version=version, document=str(settings.document_path(version)))
     return doc

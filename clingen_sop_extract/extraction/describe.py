@@ -11,11 +11,17 @@ they survive regeneration of the parse artifacts even without an API key.
 from __future__ import annotations
 
 import json
+import re
+from pathlib import Path
 
 from clingen_sop_extract.config import Settings, get_settings
 from clingen_sop_extract.extraction.llm import LLMClient
 from clingen_sop_extract.logging_config import get_logger
 from clingen_sop_extract.models import Document, Figure
+
+# pymupdf4llm placeholder for an omitted image, and a caption label (heading/bold).
+_PLACEHOLDER_RE = re.compile(r"\*\*==>\s*picture[^\n]*intentionally omitted\s*<==\*\*")
+_LABEL_RE = re.compile(r"\b(Figure|Table)\s+(\d+)\b")
 
 logger = get_logger(__name__)
 
@@ -80,6 +86,10 @@ def describe_figures(
 
     doc_path.write_text(doc.model_dump_json(indent=2), encoding="utf-8")
     _write_sidecar(version, descriptions, settings=settings)
+
+    n_md = annotate_markdown(settings.markdown_path(version), doc.figures)
+    if n_md:
+        logger.info("markdown_figures_annotated", version=version, count=n_md)
     return descriptions
 
 
@@ -108,3 +118,67 @@ def apply_sidecar(doc: Document, version: str, *, settings: Settings | None = No
             fig.description = descriptions[fig.id]
             applied += 1
     return applied
+
+
+def annotate_markdown(md_path: Path, figures: list[Figure]) -> int:
+    """Replace pymupdf4llm 'picture omitted' placeholders with figure descriptions.
+
+    Maps each placeholder to the most recent ``Figure N`` / ``Table N`` caption
+    heading above it and substitutes that figure's description (as a blockquote).
+    Placeholders with no described figure are left untouched. Returns count replaced.
+    """
+    if not md_path.exists():
+        return 0
+    by_label: dict[str, str] = {
+        fig.label.lower(): fig.description for fig in figures if fig.label and fig.description
+    }
+    if not by_label:
+        return 0
+
+    lines = md_path.read_text(encoding="utf-8").splitlines()
+
+    def caption_label(line: str) -> str | None:
+        if _PLACEHOLDER_RE.search(line) or not line.lstrip().startswith(("#", "**")):
+            return None
+        m = _LABEL_RE.search(line)
+        return f"{m.group(1)} {m.group(2)}".lower() if m else None
+
+    def lookahead_label(start: int, span: int = 4) -> str | None:
+        # Figures whose caption sits *below* the image (e.g. pedigrees).
+        seen = 0
+        for line in lines[start + 1 :]:
+            if not line.strip():
+                continue
+            label = caption_label(line)
+            if label:
+                return label
+            seen += 1
+            if seen >= span:
+                break
+        return None
+
+    current: str | None = None
+    used: set[str] = set()
+    replaced = 0
+    out: list[str] = []
+    for i, line in enumerate(lines):
+        label_above = caption_label(line)
+        if label_above:
+            current = label_above
+        if _PLACEHOLDER_RE.search(line):
+            label = current if (current and current in by_label and current not in used) else None
+            if label is None:
+                ahead = lookahead_label(i)
+                label = ahead if (ahead and ahead in by_label and ahead not in used) else None
+            if label is not None:
+                indent = line[: len(line) - len(line.lstrip())]
+                out.append(
+                    f"{indent}> **{label.title()} — description (auto-generated):** {by_label[label]}"
+                )
+                used.add(label)
+                replaced += 1
+                continue
+        out.append(line)
+
+    md_path.write_text("\n".join(out) + "\n", encoding="utf-8")
+    return replaced
