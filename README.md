@@ -11,8 +11,10 @@ Operating Procedure** (a versioned PDF) into machine-readable artifacts:
 - **A RAG knowledge base** — a SQLite store of SOP chunks, definitions, tables,
   and figures (FTS5 + optional vectors) served over **MCP** for retrieval-augmented
   curation assistance.
-- **Example curations** — gene-validity assertions scraped from ClinGen's public
-  API (optionally Playwright) as a validation/eval set and worked RAG examples.
+- **Example curations** — gene-validity assertions from ClinGen's public API
+  (listing + evidence summary) enriched with **Playwright-extracted structured
+  scoring tables** (per-proband variants, segregation, experimental evidence, and
+  the scoring totals) — a validation/eval set and worked RAG examples.
 
 It is built to absorb **new SOP versions**: drop in the next PDF, re-run the
 pipeline, get a new versioned rule set plus a diff against the prior one.
@@ -60,7 +62,7 @@ make parse VERSION=v12       # PDF -> document/markdown/tables/figures
 make chunk VERSION=v12       # -> chunks.jsonl
 make extract VERSION=v12     # LLM rule extraction (needs ANTHROPIC_API_KEY)
 make build-kb VERSION=v12    # -> SQLite knowledge base
-make scrape                  # example SOP12 curations from ClinGen
+make scrape PLAYWRIGHT=1     # example curations + structured scoring tables
 make mcp-serve               # serve the KB over MCP (stdio)
 ```
 

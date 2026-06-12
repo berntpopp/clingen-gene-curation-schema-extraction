@@ -15,9 +15,251 @@
   "date": "2022-04-18T16:00:00.000Z",
   "url": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_583e237c-18f6-4427-a04f-82ea0f020daf-2022-04-18T160000.000Z",
   "evidence_summary": "The relationship between AARS2 and primary mitochondrial disease was evaluated using the ClinGen Clinical Validity Framework as of April 18, 2022. The AARS2 gene encodes mitochondrial alanyl-tRNA synthetase 2, one of the mitochondrial aminoacyl-tRNA synthetases, which function in mitochondrial translation by catalyzing the attachment of amino acids to their cognate tRNAs. Defects in tRNA charging can result in impaired synthesis of oxidative phosphorylation complex protein subunits. The AARS2 gene was first reported in relation to autosomal recessive mitochondrial disease in 2011 (PMID: 21549344). While various names have been given to the constellation of features seen in those with AARS2 -related disease, pathogenic variants in this gene cause a primary mitochondrial disease. Therefore, the AARS2 phenotype has been lumped into one disease entity according to the ClinGen Lumping and Splitting Framework. Evidence supporting this gene-disease relationship includes case-level data and experimental data. This curation included 11 unique variants, including two nonsense, one frameshift, one in-frame deletion, and seven missense variants. Multi-exon deletions are also reported in the literature (PMID: 30285085). Of note, the c.1774C>T (p.Arg592Trp) variant is a founder variant frequently observed in European populations (PMID: 25705216). Additional recurrent variants include c.149T>G (p.Phe50Cys) and c.595C>T (p.Arg199Cys); and some missense variants have been shown to have similar function to null alleles (PMID: 24808023). There are at least 20 probands from seven publications in 2011-2020 reported with pathogenic variants in this gene (PMIDs: 21549344, 24808023, 31099476, 30285085, 31705293, 25705216). The first individuals described were of Finnish descent and had hypertrophic cardiomyopathy, weakness, and lactic acidosis which was ultimately fatal. Subsequent publications have expanded the phenotype and there now appear to be two main categories: an infantile-onset, rapidly progressive cardiomyopathy with weakness and metabolic abnormalities (PMID: 25705216) or childhood to young adult-onset ovarian failure and leukoencephalopathy (PMID: 24808023). There have also been some patients reported without leukoencephalopathy but with clear cerebellar disease (PMID: 31705293). This gene-disease relationship is also supported by a biochemical function shared with other genes associated with primary mitochondrial disease, patient cell studies showing profound respiratory chain deficiencies and mis-assembly, and E. Coli and mouse models (PMIDs: 29228266, 30285085, 24808023, 29980628). In summary, there is definitive evidence to support this gene-disease relationship, including that more than three years have elapsed since the first proposal of the association. This classification was approved by the NICHD/NINDS U24 ClinGen Mitochondrial Disease Gene Curation Expert Panel on April 18, 2022 (SOP Version 8).",
-  "scores": null,
-  "genetic_evidence": [],
-  "experimental_evidence": [],
+  "scores": {
+    "genetic_total": null,
+    "experimental_total": 5.5,
+    "total": null,
+    "case_level": 13.3,
+    "segregation": 0.0,
+    "case_control": null,
+    "function": null,
+    "functional_alteration": null,
+    "models": null,
+    "rescue": null,
+    "extra": {}
+  },
+  "genetic_evidence": [
+    {
+      "category": "case_level:Other variant type Predicted or proven null",
+      "pmid": "21549344",
+      "label": "Patient 2-II-6",
+      "points": 2.5,
+      "fields": {
+        "ProbandLabel": "Patient 2-II-6",
+        "VariantType": "Other variant type Predicted or proven null",
+        "Variant": "NM_020745.4(AARS2):c.1774C>T (p.Arg592Trp) ClinGen Allele Registry: CA129552 NM_020745.4(AARS2):c.464T>G (p.Leu155Arg) ClinGen Allele Registry: CA129554",
+        "Reference(PMID)": "Götz A, et al., 2011, PMID: 21549344 Götz A, et al., 2011, PMID: 21549344",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.5 (0.5) 2 (2)",
+        "ProbandCountedPoints": "2.5",
+        "Explanation": "Functional studies are identical to p.R521X (ala1 V500X, including virtual no respiratory activity in yeast, decreased CI/CIII and CIV activity, and no appreciable aminoacylation) Since variant is a missense variant with null function will score at 2 (R521X scored at 2.5 - 0.5)",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Death: 3 Days",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): EEG abnormality (HP:0002353) Hypertrophic cardiomyopathy (HP:0001639) Lactic acidosis (HP:0003128) Respiratory insufficiency (HP:0002093) Free text: EEG showed decreased basic activity and suspicion of bursts, with asymmetry between the hemispheres.",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Sanger sequencing Description of genotyping method: AARS2 consists of 22 exons and encodes a protein of 985 amino acids (Figure 3C). We sequenced AARS2 in 14 patients with primary mitochondrial CMP (age at onset: 1 day–15 yrs) from our pediatric patient material (~150 patients), all of whom have a suspected mitochondrial RC deficiency but no molecular diagnosis.",
+        "FunctionalData(Explanation)": "Yes (Proven founder (see PMID 25705216) SCORE at 0.5 Extensive support (COX negative fibers at 4 months) + (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).) Yes (See Functional studies from PMID: 24808023 Yeast studies with ortholog ala1(L125R) behaves as a null allele similarly to R521X (ala1V500X))",
+        "De Novo(paternity/maternityconfirmed)": "No (No) No (No)"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "21549344",
+      "label": "II-1 Family 1",
+      "points": 2.0,
+      "fields": {
+        "ProbandLabel": "II-1 Family 1",
+        "VariantType": "Other variant type",
+        "Variant": "NM_020745.4(AARS2):c.1774C>T (p.Arg592Trp) ClinGen Allele Registry: CA129552",
+        "Reference(PMID)": "Götz A, et al., 2011, PMID: 21549344",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "2 (1)",
+        "ProbandCountedPoints": "2",
+        "Explanation": "0.1 (default missense) + 0.4 (COX negative fibers at 4 months) + 0.4 (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Death: 10 Months",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Delayed gross motor development (HP:0002194) Failure to thrive (HP:0001508) Hypertrophic cardiomyopathy (HP:0001639) Lactic acidosis (HP:0003128) Muscle weakness (HP:0001324)",
+        "ProbandPreviousTesting": "mtDNA in frozen muscle also tested",
+        "ProbandMethodsofDetection": "Method 1:Exome sequencing Method 2:Homozygosity mapping",
+        "FunctionalData(Explanation)": "Yes (0.4 (COX negative fibers at 4 months) + 0.4 (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).)",
+        "De Novo(paternity/maternityconfirmed)": "No (Yes)"
+      }
+    },
+    {
+      "category": "case_level:Predicted or proven null Other variant type",
+      "pmid": "24808023",
+      "label": "P6",
+      "points": 2.5,
+      "fields": {
+        "ProbandLabel": "P6",
+        "VariantType": "Predicted or proven null Other variant type",
+        "Variant": "NM_020745.4(AARS2):c.2611dup (p.Thr871fs) NM_020745.4(AARS2):c.595C>T (p.Arg199Cys) ClinGen Allele Registry: CA320112",
+        "Reference(PMID)": "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "2 (2) 0.5 (0.5)",
+        "ProbandCountedPoints": "2.5",
+        "Explanation": "",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 20 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Ataxia (HP:0001251) Leukoencephalopathy (HP:0002352) Lower limb hypertonia (HP:0006895) Premature ovarian insufficiency (HP:0008209) Spastic paraparesis (HP:0002313)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Sanger sequencing",
+        "FunctionalData(Explanation)": "Yes (1.5 (default) + 0.5 Exon 20/22) Yes (NOTE: THIS VARIANT IS SEEN COMMONLY WITH p.Val730Met in Cis. p.Val730Met is classified as benign by multiple labs in ClinVar due to high frequency in gen pop (125 homozygotes) 0.1 (default) + 0.4 (33% activity CIV in muscle and diffuse COX deficient fibers on histo))",
+        "De Novo(paternity/maternityconfirmed)": "No No (No)"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "24808023",
+      "label": "P2 Dallabonna",
+      "points": 0.2,
+      "fields": {
+        "ProbandLabel": "P2 Dallabonna",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_020745.4(AARS2):c.1213G>A (p.Glu405Lys) ClinGen Allele Registry: CA170068 NM_020745.4(AARS2):c.2893G>A (p.Gly965Arg) ClinGen Allele Registry: CA170066",
+        "Reference(PMID)": "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.1 (0.1) 0.1 (0.1)",
+        "ProbandCountedPoints": "0.2",
+        "Explanation": "",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Onset: 1 Days",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Ataxia (HP:0001251) Congenital nystagmus (HP:0006934) Dystonia (HP:0001332) Hemiparesis (HP:0001269) Specific learning disability (HP:0001328) Free text: Condition deteriorated at 17 years with episode of A viral gastroenteritis was followed by abrupt mental decline, unintelligible speech, inability to eat due to choking, recurrent vomiting, and inability to walk because of worsening of ataxia and spasticity",
+        "ProbandPreviousTesting": "Mitochondrial disease Gene panel (500 genes)",
+        "ProbandMethodsofDetection": "Method 1:Exome sequencing",
+        "FunctionalData(Explanation)": "No No",
+        "De Novo(paternity/maternityconfirmed)": "No (Yes) No (No)"
+      }
+    },
+    {
+      "category": "case_level:Predicted or proven null Other variant type",
+      "pmid": "24808023",
+      "label": "P3 Dallabona",
+      "points": 2.5,
+      "fields": {
+        "ProbandLabel": "P3 Dallabona",
+        "VariantType": "Predicted or proven null Other variant type",
+        "Variant": "NM_020745.4(AARS2):c.1609C>T (p.Gln537Ter) NM_020745.4(AARS2):c.595C>T (p.Arg199Cys) ClinGen Allele Registry: CA320112",
+        "Reference(PMID)": "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "1.5 (1.5) 1 (0.5)",
+        "ProbandCountedPoints": "2.5",
+        "Explanation": "Score 1.0 see P1 notes on yeast",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 28 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Mental deterioration (HP:0001268) Premature ovarian insufficiency (HP:0008209) Progressive leukoencephalopathy (HP:0006980) Seizure (HP:0001250)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Exome sequencing",
+        "FunctionalData(Explanation)": "No Yes (Score 1.0 see P1 notes on yeast)",
+        "De Novo(paternity/maternityconfirmed)": "No (Yes) No (Yes)"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Predicted or proven null",
+      "pmid": "24808023",
+      "label": "P1- Dallabona et al",
+      "points": 3.0,
+      "fields": {
+        "ProbandLabel": "P1- Dallabona et al",
+        "VariantType": "Other variant type Predicted or proven null",
+        "Variant": "NM_020745.4(AARS2):c.149T>G (p.Phe50Cys) ClinGen Allele Registry: CA170062 NM_020745.4(AARS2):c.1561C>T (p.Arg521Ter) ClinGen Allele Registry: CA170064",
+        "Reference(PMID)": "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "1 (0.5) 2.5 (2)",
+        "ProbandCountedPoints": "3",
+        "Explanation": "0.1 (default) + 0.4 (ala1 studies in yeast with F22C ortholog show significantly diminished respiration at 37C, significantly diminished CIV and CI/CIII activity at 37C) + 0.4 (decreased charging at 37C) 1.5 (default) + 0.5 (decreased respiration and CIV and CI/CIII activity in yeast with V500X ortholog) + 0.5 (absent charging V500X ortholog) exon 11/22",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 2 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Ataxia (HP:0001251) Cerebellar atrophy (HP:0001272) Dysmetria (HP:0001310) Global developmental delay (HP:0001263) Leukoencephalopathy (HP:0002352) Premature ovarian insufficiency (HP:0008209) Progressive neurologic deterioration (HP:0002344)",
+        "ProbandPreviousTesting": "mtDNA showed m.5979G>A at low level heteroplasmy Seen in 28 individuals in MitoMap, 181 in Helix",
+        "ProbandMethodsofDetection": "Method 1:Exome sequencing Description of genotyping method: After excluding common single nucleotide polymorphisms (.0.1%), we prioritized the remaining changes according to the presence of homozygous or compound heterozygous mutations, as expected for a recessive inherited trait, and for known or predicted mitochondrial localization of the corresponding protein.15 This filtering led to the identification of a single outstanding gene entry, AARS2 (NC_000006.11), in which a missense (c.149T.G, p.Phe50Cys) and a nonsense (c.1561C.T, p.Arg521*) heterozygous variant were present (NM_020745.3) (figure 1C, table 1), segregating within the family",
+        "FunctionalData(Explanation)": "Yes (0.1 (default) + 0.4 (ala1 studies in yeast with F22C ortholog show significantly diminished respiration at 37C, significantly diminished CIV and CI/CIII activity at 37C) + 0.4 (decreased charging at 37C)) Yes (1.5 (default) + 0.5 (decreased respiration and CIV and CI/CIII activity in yeast with V500X ortholog) + 0.5 (absent charging V500X ortholog) exon 11/22)",
+        "De Novo(paternity/maternityconfirmed)": "No (Yes) No (Yes)"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "31705293",
+      "label": "Proband Kuo et al 2020",
+      "points": 0.6,
+      "fields": {
+        "ProbandLabel": "Proband Kuo et al 2020",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_020745.4(AARS2):c.984C>G (p.Ile328Met) NC_000006.12:g.44312118_44312120del (GRCh38) ClinGen Allele Registry: CA567154737",
+        "Reference(PMID)": "Kuo ME, et al., 2020, PMID: 31705293 Kuo ME, et al., 2020, PMID: 31705293",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.1 (0.1) 0.5 (0.5)",
+        "ProbandCountedPoints": "0.6",
+        "Explanation": "0.1 (default) 0.1 + 0.4 (LOF in yeast studies)",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 24 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Ataxia (HP:0001251) Cerebellar atrophy (HP:0001272) Dysarthria (HP:0001260) Dysmetria (HP:0001310)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Exome sequencing",
+        "FunctionalData(Explanation)": "Yes (0.1 (default) ) Yes (0.1 + 0.4 (LOF in yeast complementation studies showing no growth))",
+        "De Novo(paternity/maternityconfirmed)": "No (Yes) No (Yes)"
+      }
+    }
+  ],
+  "experimental_evidence": [
+    {
+      "category": "experimental:Functional Alteration Patient cells",
+      "pmid": "24808023",
+      "label": "Complex IV deficiency in Muscle P1",
+      "points": 1.0,
+      "fields": {
+        "Label": "Complex IV deficiency in Muscle P1",
+        "Experimental Category": "Functional Alteration Patient cells",
+        "Reference": "Dallabona C, et al., 2014, PMID: 24808023",
+        "Explanation": "In P1, the Gomori trichrome stain and succinate dehy\u0002drogenase reaction of a skeletal muscle biopsy were normal, whereas the histochemical reaction to cyto\u0002chrome c oxidase was diffusely reduced (figure 1A). Likewise, biochemical assay showed severe isolated cytochrome c oxidase deficiency (15% of residual activity) in muscle homogenate (figure 1B), whereas the activities of all respiratory chain complexes, including cytochrome c oxidase, were normal in fibroblasts. Other muscle RC enzyme activities normal, normalized for CS Oxygraphic studies performed in patients’ fibroblasts, grown in either glucose or galactose medium, showed no defect (not shown).",
+        "Score Status": "Score",
+        "Points (default points)": "1 (1)",
+        "Reason for Changed Score": ""
+      }
+    },
+    {
+      "category": "experimental:Model Systems Non-human model organism",
+      "pmid": "29228266",
+      "label": "Knock in of C749A and V760E (C744A and V755E) in Mouse",
+      "points": 1.0,
+      "fields": {
+        "Label": "Knock in of C749A and V760E (C744A and V755E) in Mouse",
+        "Experimental Category": "Model Systems Non-human model organism",
+        "Reference": "Hilander T, et al., 2018, PMID: 29228266",
+        "Explanation": "The first hmtAlaRS substitution C749A is equivalent to the editing-deficient E. coli mutant C666A. Structural prediction suggests that its substitution for alanine severely disrupts the editing activity The second hmtAlaRS mutant V760E mimics the sti mouse mutation A734E. This is a structural residue supporting the architecture of the editing site and forming hydrophobic interactions with conserved alanine, leucine and valine ( C744A or V755E) Both mutations are embryonic lethal in the homozygous state (Figure ​(Figure2C) Our heterozygous mtAlaRS mice were completely normal, Results further illustrate that heterozygosity for a severe mtAlaRS editing defect is not pathogenic. IN E.COLI EXPRESSING hmtAlaRS Determination of post-transfer editing of mischarged Ser-tRNAAla showed that the C749A mutant was severely defective in editing while the initial velocity of the post-transfer editing activity of the V760E mutant was only slightly reduced (Figure ​(Figure1E1E and F). In vitro mis-aminoacylation assay demonstrated that the C749A mutant generated considerably more Ser-tRNAAla than the wild type synthetase, consistent with its abolished post-transfer editing activity (Figure ​(Figure1G).1G). The V760E mutant produced less Ser-tRNAAla than the severe mutant, but also more than the wild type enzyme.",
+        "Score Status": "Score",
+        "Points (default points)": "1 (2)",
+        "Reason for Changed Score": "0.5 (embryonic lethal) + 0.5 (increase in mischarging of Ser tRNA Ala)"
+      }
+    },
+    {
+      "category": "experimental:Biochemical Function A",
+      "pmid": "29980628",
+      "label": "Review of mitochondrial translation disorders",
+      "points": 2.0,
+      "fields": {
+        "Label": "Review of mitochondrial translation disorders",
+        "Experimental Category": "Biochemical Function A",
+        "Reference": "Boczonadi V, et al., 2018, PMID: 29980628",
+        "Explanation": "See PMID: 16476954 for MT-TA related myopathy",
+        "Score Status": "Score",
+        "Points (default points)": "2 (0.5)",
+        "Reason for Changed Score": ">10+ genes with mitochondrial disease association implicated in mitochondrial translation"
+      }
+    },
+    {
+      "category": "experimental:Functional Alteration Patient cells",
+      "pmid": "30285085",
+      "label": "Muscle and Cardiac RC assay and BN Page Patient 2",
+      "points": 1.5,
+      "fields": {
+        "Label": "Muscle and Cardiac RC assay and BN Page Patient 2",
+        "Experimental Category": "Functional Alteration Patient cells",
+        "Reference": "Sommerville EW, et al., 2019, PMID: 30285085",
+        "Explanation": "CI (<25%) and CIV (5%) activity markedly reduced in patient 2 skeletal muscle and cardiac muscle Biochemical analysis of mitochondrial respiratory chain complex activities (Fig. 1C) revealed markedly decreased complex I and complex IV activities with low complex III activity in Patient 1 and Patient 2 skeletal muscle relative to controls. Similarly, severe complex I and complex IV activities with low complex III activity were also noted in the cardiac muscle from Patient 2, relative to age-matched controls. There was marked loss of MT-COI (complex IV) and NDUFB8 (complex I) subunits with a mild reduction of UQCRC2 (complex III)",
+        "Score Status": "Score",
+        "Points (default points)": "1.5 (1)",
+        "Reason for Changed Score": "0.5 (Combined Oxphos def muscle) + 0.5 (combined oxphos def heart) + 0.5 (reduction un expression of subunits NDUFB8, UQCRC2, MT0CO1 on WB), However functional alteration max will be reached so only 1 pt can be counted"
+      }
+    }
+  ],
   "raw": {
     "symbol": "AARS2",
     "hgnc_id": "HGNC:21022",
@@ -34,6 +276,448 @@
     "animal_model_only": 0,
     "report_id": "583e237c-18f6-4427-a04f-82ea0f020daf",
     "released": "04/18/2022",
-    "date": "2022-04-18T16:00:00.000Z"
+    "date": "2022-04-18T16:00:00.000Z",
+    "structured_tables": [
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Gene-Disease Validity Details"
+          ]
+        ]
+      },
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "Evidence Summary:",
+            "The relationship between AARS2 and primary mitochondrial disease was evaluated using the ClinGen Clinical Validity Framework as of April 18, 2022. The AARS2 gene encodes mitochondrial alanyl-tRNA synthetase 2, one of the mitochondrial aminoacyl-tRNA synthetases, which function in mitochondrial translation by catalyzing the attachment of amino acids to their cognate tRNAs. Defects in tRNA charging can result in impaired synthesis of oxidative phosphorylation complex protein subunits. The AARS2 gene was first reported in relation to autosomal recessive mitochondrial disease in 2011 (PMID: 21549344). While various names have been given to the constellation of features seen in those with AARS2-related disease, pathogenic variants in this gene cause a primary mitochondrial disease. Therefore, the AARS2 phenotype has been lumped into one disease entity according to the ClinGen Lumping and Splitting Framework. Evidence supporting this gene-disease relationship includes case-level data and experimental data. This curation included 11 unique variants, including two nonsense, one frameshift, one in-frame deletion, and seven missense variants. Multi-exon deletions are also reported in the literature (PMID: 30285085). Of note, the c.1774C>T (p.Arg592Trp) variant is a founder variant frequently observed in European populations (PMID: 25705216). Additional recurrent variants include c.149T>G (p.Phe50Cys) and c.595C>T (p.Arg199Cys); and some missense variants have been shown to have similar function to null alleles (PMID: 24808023). There are at least 20 probands from seven publications in 2011-2020 reported with pathogenic variants in this gene (PMIDs: 21549344, 24808023, 31099476, 30285085, 31705293, 25705216). The first individuals described were of Finnish descent and had hypertrophic cardiomyopathy, weakness, and lactic acidosis which was ultimately fatal. Subsequent publications have expanded the phenotype and there now appear to be two main categories: an infantile-onset, rapidly progressive cardiomyopathy with weakness and metabolic abnormalities (PMID: 25705216) or childhood to young adult-onset ovarian failure and leukoencephalopathy (PMID: 24808023). There have also been some patients reported without leukoencephalopathy but with clear cerebellar disease (PMID: 31705293). This gene-disease relationship is also supported by a biochemical function shared with other genes associated with primary mitochondrial disease, patient cell studies showing profound respiratory chain deficiencies and mis-assembly, and E. Coli and mouse models (PMIDs: 29228266, 30285085, 24808023, 29980628). In summary, there is definitive evidence to support this gene-disease relationship, including that more than three years have elapsed since the first proposal of the association. This classification was approved by the NICHD/NINDS U24 ClinGen Mitochondrial Disease Gene Curation Expert Panel on April 18, 2022 (SOP Version 8). Gene Clinical Validity Standard Operating Procedures (SOP) - SOP8"
+          ]
+        ]
+      },
+      {
+        "label": "genetic_summary",
+        "headers": [],
+        "rows": [
+          [
+            "Genetic Evidence",
+            "Case-Level Data",
+            "Evidence Type",
+            "Case Information Type",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Default (per variant)",
+            "Range (per variant)",
+            "Variant Count",
+            "Proband Count",
+            "Total (Max)",
+            "Counted"
+          ],
+          [
+            "Variant Evidence",
+            "Autosomal Dominant or X-linked Disorder",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Autosomal Recessive Disease",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "4",
+            "7",
+            "13.8 (12)",
+            "12"
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            "10"
+          ],
+          [
+            "Segregation Evidence",
+            "",
+            "Range",
+            "Summed LOD",
+            "Family Count",
+            "",
+            ""
+          ],
+          [
+            "Candidate gene sequencing",
+            "0-3",
+            "",
+            ""
+          ],
+          [
+            "Exome/genome or all genes sequenced in linkage region",
+            "",
+            ""
+          ],
+          [
+            "Total Summed LOD Score",
+            "",
+            ""
+          ],
+          [
+            "Case-Control Data",
+            "Case-Control Study Type",
+            "Case-Control Quality Criteria",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Points/Study",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Single Variant Analysis",
+            "1. Variant Detection Methodology 2. Power 3. Bias and confounding 4. Statistical Significance",
+            "0-6",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Aggregate Variant Analysis",
+            "0-6",
+            "",
+            ""
+          ],
+          [
+            "Total Genetic Evidence Points (Maximum 12)",
+            "12"
+          ],
+          [
+            "Experimental Evidence",
+            "Evidence Category",
+            "Evidence Type",
+            "Guidelines",
+            "",
+            "Points"
+          ],
+          [
+            "Default",
+            "Range",
+            "Max",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Function",
+            "Biochemical Function",
+            "0.5",
+            "0 - 2",
+            "2",
+            "1",
+            "2",
+            "2"
+          ],
+          [
+            "Protein Interaction",
+            "0.5",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Expression",
+            "0.5",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Functional Alteration",
+            "Patient cells",
+            "1",
+            "0 - 2",
+            "2",
+            "2",
+            "2.5",
+            "2"
+          ],
+          [
+            "Non-patient cells",
+            "0.5",
+            "0 - 1",
+            "",
+            ""
+          ],
+          [
+            "Models",
+            "Non-human model organism",
+            "2",
+            "0 - 4",
+            "4",
+            "1",
+            "1",
+            "1"
+          ],
+          [
+            "Cell culture model",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Rescue",
+            "Rescue in human",
+            "2",
+            "0 - 4",
+            "",
+            ""
+          ],
+          [
+            "Rescue in non-human model organism",
+            "2",
+            "0 - 4",
+            "",
+            ""
+          ],
+          [
+            "Rescue in cell culture model",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Rescue in patient cells",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Total Experimental Evidence Points (Maximum 6)",
+            "5"
+          ]
+        ]
+      },
+      {
+        "label": "case_level_variant",
+        "headers": [
+          "ProbandLabel",
+          "VariantType",
+          "Variant",
+          "Reference(PMID)",
+          "ScoreStatus",
+          "ProbandPoints(defaultpoints)",
+          "ProbandCountedPoints",
+          "Explanation",
+          "ProbandSex",
+          "ProbandAge",
+          "ProbandEthnicity",
+          "ProbandPhenotypes",
+          "ProbandPreviousTesting",
+          "ProbandMethodsofDetection",
+          "FunctionalData(Explanation)",
+          "De Novo(paternity/maternityconfirmed)"
+        ],
+        "rows": [
+          [
+            "Patient 2-II-6",
+            "Other variant type Predicted or proven null",
+            "NM_020745.4(AARS2):c.1774C>T (p.Arg592Trp) ClinGen Allele Registry: CA129552 NM_020745.4(AARS2):c.464T>G (p.Leu155Arg) ClinGen Allele Registry: CA129554",
+            "Götz A, et al., 2011, PMID: 21549344 Götz A, et al., 2011, PMID: 21549344",
+            "Score Score",
+            "0.5 (0.5) 2 (2)",
+            "2.5",
+            "Functional studies are identical to p.R521X (ala1 V500X, including virtual no respiratory activity in yeast, decreased CI/CIII and CIV activity, and no appreciable aminoacylation) Since variant is a missense variant with null function will score at 2 (R521X scored at 2.5 - 0.5)",
+            "Female",
+            "Age of Death: 3 Days",
+            "",
+            "HPO terms(s): EEG abnormality (HP:0002353) Hypertrophic cardiomyopathy (HP:0001639) Lactic acidosis (HP:0003128) Respiratory insufficiency (HP:0002093) Free text: EEG showed decreased basic activity and suspicion of bursts, with asymmetry between the hemispheres.",
+            "",
+            "Method 1:Sanger sequencing Description of genotyping method: AARS2 consists of 22 exons and encodes a protein of 985 amino acids (Figure 3C). We sequenced AARS2 in 14 patients with primary mitochondrial CMP (age at onset: 1 day–15 yrs) from our pediatric patient material (~150 patients), all of whom have a suspected mitochondrial RC deficiency but no molecular diagnosis.",
+            "Yes (Proven founder (see PMID 25705216) SCORE at 0.5 Extensive support (COX negative fibers at 4 months) + (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).) Yes (See Functional studies from PMID: 24808023 Yeast studies with ortholog ala1(L125R) behaves as a null allele similarly to R521X (ala1V500X))",
+            "No (No) No (No)"
+          ],
+          [
+            "II-1 Family 1",
+            "Other variant type",
+            "NM_020745.4(AARS2):c.1774C>T (p.Arg592Trp) ClinGen Allele Registry: CA129552",
+            "Götz A, et al., 2011, PMID: 21549344",
+            "Score",
+            "2 (1)",
+            "2",
+            "0.1 (default missense) + 0.4 (COX negative fibers at 4 months) + 0.4 (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).",
+            "Female",
+            "Age of Death: 10 Months",
+            "",
+            "HPO terms(s): Delayed gross motor development (HP:0002194) Failure to thrive (HP:0001508) Hypertrophic cardiomyopathy (HP:0001639) Lactic acidosis (HP:0003128) Muscle weakness (HP:0001324)",
+            "mtDNA in frozen muscle also tested",
+            "Method 1:Exome sequencing Method 2:Homozygosity mapping",
+            "Yes (0.4 (COX negative fibers at 4 months) + 0.4 (AUTOPSY: Blue native electrophoresis (BN-PAGE) of the mitochondrial respiratory chain (RC) complexes9 revealed a near-total lack of COX and complex I (CI) in the heart, severe COX deficiency and reduction of CI in the brain, and partial complex III (CIII) deficiency in both tissues, whereas all complexes were unaffected in the liver (Figure 1C).)",
+            "No (Yes)"
+          ],
+          [
+            "P6",
+            "Predicted or proven null Other variant type",
+            "NM_020745.4(AARS2):c.2611dup (p.Thr871fs) NM_020745.4(AARS2):c.595C>T (p.Arg199Cys) ClinGen Allele Registry: CA320112",
+            "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+            "Score Score",
+            "2 (2) 0.5 (0.5)",
+            "2.5",
+            "",
+            "Female",
+            "Age of Onset: 20 Years",
+            "",
+            "HPO terms(s): Ataxia (HP:0001251) Leukoencephalopathy (HP:0002352) Lower limb hypertonia (HP:0006895) Premature ovarian insufficiency (HP:0008209) Spastic paraparesis (HP:0002313)",
+            "",
+            "Method 1:Sanger sequencing",
+            "Yes (1.5 (default) + 0.5 Exon 20/22) Yes (NOTE: THIS VARIANT IS SEEN COMMONLY WITH p.Val730Met in Cis. p.Val730Met is classified as benign by multiple labs in ClinVar due to high frequency in gen pop (125 homozygotes) 0.1 (default) + 0.4 (33% activity CIV in muscle and diffuse COX deficient fibers on histo))",
+            "No No (No)"
+          ],
+          [
+            "P2 Dallabonna",
+            "Other variant type Other variant type",
+            "NM_020745.4(AARS2):c.1213G>A (p.Glu405Lys) ClinGen Allele Registry: CA170068 NM_020745.4(AARS2):c.2893G>A (p.Gly965Arg) ClinGen Allele Registry: CA170066",
+            "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+            "Score Score",
+            "0.1 (0.1) 0.1 (0.1)",
+            "0.2",
+            "",
+            "Male",
+            "Age of Onset: 1 Days",
+            "",
+            "HPO terms(s): Ataxia (HP:0001251) Congenital nystagmus (HP:0006934) Dystonia (HP:0001332) Hemiparesis (HP:0001269) Specific learning disability (HP:0001328) Free text: Condition deteriorated at 17 years with episode of A viral gastroenteritis was followed by abrupt mental decline, unintelligible speech, inability to eat due to choking, recurrent vomiting, and inability to walk because of worsening of ataxia and spasticity",
+            "Mitochondrial disease Gene panel (500 genes)",
+            "Method 1:Exome sequencing",
+            "No No",
+            "No (Yes) No (No)"
+          ],
+          [
+            "P3 Dallabona",
+            "Predicted or proven null Other variant type",
+            "NM_020745.4(AARS2):c.1609C>T (p.Gln537Ter) NM_020745.4(AARS2):c.595C>T (p.Arg199Cys) ClinGen Allele Registry: CA320112",
+            "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+            "Score Score",
+            "1.5 (1.5) 1 (0.5)",
+            "2.5",
+            "Score 1.0 see P1 notes on yeast",
+            "Female",
+            "Age of Onset: 28 Years",
+            "",
+            "HPO terms(s): Mental deterioration (HP:0001268) Premature ovarian insufficiency (HP:0008209) Progressive leukoencephalopathy (HP:0006980) Seizure (HP:0001250)",
+            "",
+            "Method 1:Exome sequencing",
+            "No Yes (Score 1.0 see P1 notes on yeast)",
+            "No (Yes) No (Yes)"
+          ],
+          [
+            "P1- Dallabona et al",
+            "Other variant type Predicted or proven null",
+            "NM_020745.4(AARS2):c.149T>G (p.Phe50Cys) ClinGen Allele Registry: CA170062 NM_020745.4(AARS2):c.1561C>T (p.Arg521Ter) ClinGen Allele Registry: CA170064",
+            "Dallabona C, et al., 2014, PMID: 24808023 Dallabona C, et al., 2014, PMID: 24808023",
+            "Score Score",
+            "1 (0.5) 2.5 (2)",
+            "3",
+            "0.1 (default) + 0.4 (ala1 studies in yeast with F22C ortholog show significantly diminished respiration at 37C, significantly diminished CIV and CI/CIII activity at 37C) + 0.4 (decreased charging at 37C) 1.5 (default) + 0.5 (decreased respiration and CIV and CI/CIII activity in yeast with V500X ortholog) + 0.5 (absent charging V500X ortholog) exon 11/22",
+            "Female",
+            "Age of Onset: 2 Years",
+            "",
+            "HPO terms(s): Ataxia (HP:0001251) Cerebellar atrophy (HP:0001272) Dysmetria (HP:0001310) Global developmental delay (HP:0001263) Leukoencephalopathy (HP:0002352) Premature ovarian insufficiency (HP:0008209) Progressive neurologic deterioration (HP:0002344)",
+            "mtDNA showed m.5979G>A at low level heteroplasmy Seen in 28 individuals in MitoMap, 181 in Helix",
+            "Method 1:Exome sequencing Description of genotyping method: After excluding common single nucleotide polymorphisms (.0.1%), we prioritized the remaining changes according to the presence of homozygous or compound heterozygous mutations, as expected for a recessive inherited trait, and for known or predicted mitochondrial localization of the corresponding protein.15 This filtering led to the identification of a single outstanding gene entry, AARS2 (NC_000006.11), in which a missense (c.149T.G, p.Phe50Cys) and a nonsense (c.1561C.T, p.Arg521*) heterozygous variant were present (NM_020745.3) (figure 1C, table 1), segregating within the family",
+            "Yes (0.1 (default) + 0.4 (ala1 studies in yeast with F22C ortholog show significantly diminished respiration at 37C, significantly diminished CIV and CI/CIII activity at 37C) + 0.4 (decreased charging at 37C)) Yes (1.5 (default) + 0.5 (decreased respiration and CIV and CI/CIII activity in yeast with V500X ortholog) + 0.5 (absent charging V500X ortholog) exon 11/22)",
+            "No (Yes) No (Yes)"
+          ],
+          [
+            "Proband Kuo et al 2020",
+            "Other variant type Other variant type",
+            "NM_020745.4(AARS2):c.984C>G (p.Ile328Met) NC_000006.12:g.44312118_44312120del (GRCh38) ClinGen Allele Registry: CA567154737",
+            "Kuo ME, et al., 2020, PMID: 31705293 Kuo ME, et al., 2020, PMID: 31705293",
+            "Score Score",
+            "0.1 (0.1) 0.5 (0.5)",
+            "0.6",
+            "0.1 (default) 0.1 + 0.4 (LOF in yeast studies)",
+            "Female",
+            "Age of Onset: 24 Years",
+            "",
+            "HPO terms(s): Ataxia (HP:0001251) Cerebellar atrophy (HP:0001272) Dysarthria (HP:0001260) Dysmetria (HP:0001310)",
+            "",
+            "Method 1:Exome sequencing",
+            "Yes (0.1 (default) ) Yes (0.1 + 0.4 (LOF in yeast complementation studies showing no growth))",
+            "No (Yes) No (Yes)"
+          ]
+        ]
+      },
+      {
+        "label": "experimental",
+        "headers": [
+          "Label",
+          "Experimental Category",
+          "Reference",
+          "Explanation",
+          "Score Status",
+          "Points (default points)",
+          "Reason for Changed Score"
+        ],
+        "rows": [
+          [
+            "Complex IV deficiency in Muscle P1",
+            "Functional Alteration Patient cells",
+            "Dallabona C, et al., 2014, PMID: 24808023",
+            "In P1, the Gomori trichrome stain and succinate dehy\u0002drogenase reaction of a skeletal muscle biopsy were normal, whereas the histochemical reaction to cyto\u0002chrome c oxidase was diffusely reduced (figure 1A). Likewise, biochemical assay showed severe isolated cytochrome c oxidase deficiency (15% of residual activity) in muscle homogenate (figure 1B), whereas the activities of all respiratory chain complexes, including cytochrome c oxidase, were normal in fibroblasts. Other muscle RC enzyme activities normal, normalized for CS Oxygraphic studies performed in patients’ fibroblasts, grown in either glucose or galactose medium, showed no defect (not shown).",
+            "Score",
+            "1 (1)",
+            ""
+          ],
+          [
+            "Knock in of C749A and V760E (C744A and V755E) in Mouse",
+            "Model Systems Non-human model organism",
+            "Hilander T, et al., 2018, PMID: 29228266",
+            "The first hmtAlaRS substitution C749A is equivalent to the editing-deficient E. coli mutant C666A. Structural prediction suggests that its substitution for alanine severely disrupts the editing activity The second hmtAlaRS mutant V760E mimics the sti mouse mutation A734E. This is a structural residue supporting the architecture of the editing site and forming hydrophobic interactions with conserved alanine, leucine and valine ( C744A or V755E) Both mutations are embryonic lethal in the homozygous state (Figure ​(Figure2C) Our heterozygous mtAlaRS mice were completely normal, Results further illustrate that heterozygosity for a severe mtAlaRS editing defect is not pathogenic. IN E.COLI EXPRESSING hmtAlaRS Determination of post-transfer editing of mischarged Ser-tRNAAla showed that the C749A mutant was severely defective in editing while the initial velocity of the post-transfer editing activity of the V760E mutant was only slightly reduced (Figure ​(Figure1E1E and F). In vitro mis-aminoacylation assay demonstrated that the C749A mutant generated considerably more Ser-tRNAAla than the wild type synthetase, consistent with its abolished post-transfer editing activity (Figure ​(Figure1G).1G). The V760E mutant produced less Ser-tRNAAla than the severe mutant, but also more than the wild type enzyme.",
+            "Score",
+            "1 (2)",
+            "0.5 (embryonic lethal) + 0.5 (increase in mischarging of Ser tRNA Ala)"
+          ],
+          [
+            "Review of mitochondrial translation disorders",
+            "Biochemical Function A",
+            "Boczonadi V, et al., 2018, PMID: 29980628",
+            "See PMID: 16476954 for MT-TA related myopathy",
+            "Score",
+            "2 (0.5)",
+            ">10+ genes with mitochondrial disease association implicated in mitochondrial translation"
+          ],
+          [
+            "Muscle and Cardiac RC assay and BN Page Patient 2",
+            "Functional Alteration Patient cells",
+            "Sommerville EW, et al., 2019, PMID: 30285085",
+            "CI (<25%) and CIV (5%) activity markedly reduced in patient 2 skeletal muscle and cardiac muscle Biochemical analysis of mitochondrial respiratory chain complex activities (Fig. 1C) revealed markedly decreased complex I and complex IV activities with low complex III activity in Patient 1 and Patient 2 skeletal muscle relative to controls. Similarly, severe complex I and complex IV activities with low complex III activity were also noted in the cardiac muscle from Patient 2, relative to age-matched controls. There was marked loss of MT-COI (complex IV) and NDUFB8 (complex I) subunits with a mild reduction of UQCRC2 (complex III)",
+            "Score",
+            "1.5 (1)",
+            "0.5 (Combined Oxphos def muscle) + 0.5 (combined oxphos def heart) + 0.5 (reduction un expression of subunits NDUFB8, UQCRC2, MT0CO1 on WB), However functional alteration max will be reached so only 1 pt can be counted"
+          ]
+        ]
+      }
+    ]
   }
 }

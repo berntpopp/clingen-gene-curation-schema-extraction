@@ -74,5 +74,8 @@ Adapter output for the sibling app: `name`, `version`, `source`, `schema_hash`,
 Listing fields: `perm_id`, `report_id`, `gene_symbol`, `hgnc_id`,
 `disease_name`, `mondo`, `moi`, `sop`, `classification`, `expert_panel`,
 `affiliate_id`, `animal_model_only`, `released`, `date`, `url`. Detail fields:
-`evidence_summary` (from the expand fragment), `scores`, `genetic_evidence[]`,
-`experimental_evidence[]` (from the optional Playwright path), `raw` (original row).
+`evidence_summary` (from the expand fragment); and from the Playwright path:
+`scores` (`ScoreBreakdown` — case_level/segregation/experimental_total/total),
+`genetic_evidence[]` and `experimental_evidence[]` (`EvidenceRow`: category,
+label, pmid, points, fields), plus `raw.structured_tables` (labelled
+headers+rows for the genetic summary matrix, variants, segregation, experimental).

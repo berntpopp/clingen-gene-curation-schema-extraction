@@ -18,8 +18,11 @@ into two machine-readable products:
    and figures (with FTS5 and optional vector search) served over MCP for
    retrieval-augmented question answering and curation assistance.
 
-It also scrapes example gene-validity curations from ClinGen (public JSON API +
-optional Playwright) as a validation/eval set and as worked examples for RAG.
+It also scrapes example gene-validity curations from ClinGen: the public JSON API
+for the listing + evidence summary, and Playwright to extract the per-curation
+**structured scoring tables** (variant/segregation/experimental evidence + totals)
+that the page renders client-side. These are a validation/eval set and worked RAG
+examples.
 
 The design goal is **flexibility across SOP versions**: a new PDF should flow
 through the same stages and produce a new versioned rule set plus a diff against
@@ -36,7 +39,8 @@ the prior version.
   - `chunking/` — `Document` → RAG `Chunk`s with stable IDs + provenance
   - `extraction/` — LLM rule extraction into `SopRuleSet` + the gene-curator adapter
   - `kb/` — build/query the SQLite RAG knowledge base
-  - `scraping/` — ClinGen API client, expand-HTML parser, optional Playwright
+  - `scraping/` — ClinGen API client, expand-HTML parser, Playwright renderer +
+    pure table mapping (`curation_tables.py`)
   - `mcp/` — FastMCP server exposing the knowledge base
   - `pipeline.py` — orchestrates stages; `cli.py` is the Typer entrypoint
 - `tests/` — `unit/`, `integration/`, `fixtures/` (do not create alternate roots)

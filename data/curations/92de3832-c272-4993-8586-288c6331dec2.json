@@ -15,9 +15,355 @@
   "date": "2024-03-14T16:00:00.000Z",
   "url": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_92de3832-c272-4993-8586-288c6331dec2-2024-03-14T160000.000Z",
   "evidence_summary": "AARS1 was first reported in relation to autosomal dominant Charcot-Marie-Tooth disease type 2N in 2010 (Latour et al., PMID:20045102). Per criteria outlined by the ClinGen Lumping and Splitting Working Group, we found differences in inheritance pattern AND/OR phenotypic variability. Therefore, the following disease entities have been split into multiple disease entities, Charcot-Marie-Tooth, axonal, type 2N (OMIM:613287), Developmental and epileptic encephalopathy 29 (OMIM: 616339), and Trichothiodystrophy 8, nonphotosensitive (OMIM: 619691). Age of onset for CMT2N ranges from adolescence to early adulthood and the phenotype consists of reduced or absent tendon reflexes, distal motor weakness, and often sensory disturbances. Electromyographic studies demonstrate sensory and motor axonal neuropathy. Five missense variants that have been reported in seven probands in four publications (PMIDs: 20045102, 22009580, 22206013, 30124830) are included in this curation. The mechanism of pathogenicity appears to be gain of function. This gene-disease relationship is also supported by aminoacylation assays, rescue experiments in yeast, and a zebrafish model (PMIDs: 22009580, 33753480, 30124830). McLaughlin et al., 2012 demonstrated a reduction in AARS enzyme activity by measuring aminoacylation of tRNA(Ala) by WT, N71Y, and R329H AARS enzymes. Additionally, ALA1 null Saccharomyces cerevisiae were transfected with WT, N71Y, or R329H ALA1, or an empty vector and yeast viability measured. N71Y and R329H ALA1 were unable to rescue the ALA1 null yeast. This experiment was repeated by Waterman et al., 2018 for three more variants, showing that the R326W and S627L variants are also unable to rescue ALA1 null yeast, while the E337K variant increased growth when compared to WT ALA1. Waterman et al., used a morpholino zebrafish model to further investigate the R326W, S627L, and E337K mutations. Injections of mutant mRNA produced toxicity in Zebrafish embryos and showed an irregular and less well defined pattern of nerves across each somite, which equal injections of WT mRNA did not produce. In summary, there is definitive evidence supporting the relationship between AARS1 and autosomal dominant Charcot-Marie-Tooth disease axonal type 2N. This has been repeatedly demonstrated in both the research and clinical diagnostic settings, and has been upheld over time. This classification was approved by the ClinGen Charcot-Marie-Tooth disease GCEP on the meeting date September 12, 2023 (SOP Version 9).",
-  "scores": null,
-  "genetic_evidence": [],
-  "experimental_evidence": [],
+  "scores": {
+    "genetic_total": null,
+    "experimental_total": 3.0,
+    "total": null,
+    "case_level": 7.0,
+    "segregation": 13.2,
+    "case_control": null,
+    "function": null,
+    "functional_alteration": null,
+    "models": null,
+    "rescue": null,
+    "extra": {}
+  },
+  "genetic_evidence": [
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "20045102",
+      "label": "IV.13",
+      "points": 0.75,
+      "fields": {
+        "ProbandLabel": "IV.13",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+        "Reference(PMID)": "Latour P, et al., 2010, PMID: 20045102",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "0.75 (0.5)",
+        "ProbandCountedPoints": "0.75",
+        "Explanation": "hotspot",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 25 Years",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Linkage analysis Method 2:Genotyping Description of genotyping method: Sequencing of coding exons and linkage analysis were negative for all CMT2 and DI-CMT genes known to date. A genome-wide scan was performed with the Affymetrix Genome-Wide Human SNP 6.0 Array.",
+        "FunctionalData(Explanation)": "Yes (aminoacylation assay and rescue experiments in yeast)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "20045102",
+      "label": "II.1",
+      "points": 0.75,
+      "fields": {
+        "ProbandLabel": "II.1",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+        "Reference(PMID)": "Latour P, et al., 2010, PMID: 20045102",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "0.75 (0.5)",
+        "ProbandCountedPoints": "0.75",
+        "Explanation": "hotspot",
+        "ProbandSex": "Unknown",
+        "ProbandAge": "Age of Onset: 14 Years",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Sanger sequencing Description of genotyping method: candidate gene sequencing",
+        "FunctionalData(Explanation)": "Yes (aminoacylation assay and rescue experiments in yeast)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "22009580",
+      "label": "McLaughlin family CMT243",
+      "points": 1.0,
+      "fields": {
+        "ProbandLabel": "McLaughlin family CMT243",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+        "Reference(PMID)": "McLaughlin HM, et al., 2012, PMID: 22009580",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "1 (0.5)",
+        "ProbandCountedPoints": "1",
+        "Explanation": "hotspot (+0.5)",
+        "ProbandSex": "Unknown",
+        "ProbandAge": "",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "HPO terms(s): Gait disturbance (HP:0001288) Pes cavus (HP:0001761) Sensorineural hearing impairment (HP:0000407)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+        "FunctionalData(Explanation)": "Yes (aminoacylation assays and rescue experiment in yeast)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "22206013",
+      "label": "Patient 1 (II.1)",
+      "points": 1.0,
+      "fields": {
+        "ProbandLabel": "Patient 1 (II.1)",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.211A>T (p.Asn71Tyr) Clingen Allele Registry: CA259750",
+        "Reference(PMID)": "Lin KP, et al., 2011, PMID: 22206013",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "1 (0.5)",
+        "ProbandCountedPoints": "1",
+        "Explanation": "case level variant evidence (+0.5): in vitro studies demonstrate loss of enzyme activity via aminoacylation assay.",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Onset: 30 Years",
+        "ProbandEthnicity": "Not Hispanic or Latino",
+        "ProbandPhenotypes": "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Sanger sequencing Description of genotyping method: Mutational analyses of the MFN2, RAB7, TRPV4, GARS, NEFL, HSPB1, MPZ, GDAP1, HSPB8, DNM2, AARS and YARS genes were performed by PCR amplification",
+        "FunctionalData(Explanation)": "Yes (aminoacylation assay and rescue experiments in yeast)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "30124830",
+      "label": "H19.III-3",
+      "points": 1.0,
+      "fields": {
+        "ProbandLabel": "H19.III-3",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.1009G>A (p.Glu337Lys) Clingen Allele Registry: CA396564214",
+        "Reference(PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "1 (0.5)",
+        "ProbandCountedPoints": "1",
+        "Explanation": "hotspot (+0.5)",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Onset: 7 Years",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+        "FunctionalData(Explanation)": "Yes (yeast rescue experiments and zebrafish model)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "30124830",
+      "label": "L21.III-46",
+      "points": 1.5,
+      "fields": {
+        "ProbandLabel": "L21.III-46",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.976C>T (p.Arg326Trp) Clingen Allele Registry: CA8140959",
+        "Reference(PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "1.5 (0.5)",
+        "ProbandCountedPoints": "1.5",
+        "Explanation": "hotspot (+0.5); case level variant evidence (+0.5) variant unable to rescue the ALA1 null yeast, confirming protein dysfunction.",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 35 Years",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "HPO terms(s): Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+        "FunctionalData(Explanation)": "Yes (yeast rescue experiments and zebrafish model)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "30124830",
+      "label": "H9.IV-1",
+      "points": 1.0,
+      "fields": {
+        "ProbandLabel": "H9.IV-1",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001605.3(AARS1):c.1880C>T (p.Ser627Leu) Clingen Allele Registry: CA396558125",
+        "Reference(PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "1 (0.5)",
+        "ProbandCountedPoints": "1",
+        "Explanation": "case level variant evidence (+0.5) variant unable to rescue the ALA1 null yeast, confirming protein dysfunction.",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Report: 26 Years",
+        "ProbandEthnicity": "Unknown",
+        "ProbandPhenotypes": "HPO terms(s): Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Method 1:Sanger sequencing Method 2:Next generation sequencing panels Description of genotyping method: A custom-made sequence capture containing all exons of known CMT-associated genes, followed by next generation sequencing",
+        "FunctionalData(Explanation)": "Yes (rescue experiment in yeast and injections of mutant mRNA in zebrafish)",
+        "De Novo(paternity/maternityconfirmed)": "No"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "20045102",
+      "label": "family 2 (II.1)",
+      "points": 1.2,
+      "fields": {
+        "Family (Proband) Label": "family 2 (II.1)",
+        "Reference (PMID)": "Latour P, et al., 2010, PMID: 20045102",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "2",
+        "# Unaff": "2",
+        "LOD Score": "Calculated:1.2",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Candidate gene sequencing"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "20045102",
+      "label": "family 1 (IV.13)",
+      "points": 4.77,
+      "fields": {
+        "Family (Proband) Label": "family 1 (IV.13)",
+        "Reference (PMID)": "Latour P, et al., 2010, PMID: 20045102",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "17",
+        "# Unaff": "6",
+        "LOD Score": "Published:4.77",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Exome, genome, or all genes sequenced in linkage region"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "22009580",
+      "label": "CMT243 (McLaughlin family CMT243)",
+      "points": 2.41,
+      "fields": {
+        "Family (Proband) Label": "CMT243 (McLaughlin family CMT243)",
+        "Reference (PMID)": "McLaughlin HM, et al., 2012, PMID: 22009580",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Gait disturbance (HP:0001288) Pes cavus (HP:0001761) Sensorineural hearing impairment (HP:0000407)",
+        "# Aff": "9",
+        "# Unaff": "8",
+        "LOD Score": "Calculated:2.41",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Candidate gene sequencing"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "22206013",
+      "label": "Lin patient 1 family (Patient 1 (II.1))",
+      "points": 1.81,
+      "fields": {
+        "Family (Proband) Label": "Lin patient 1 family (Patient 1 (II.1))",
+        "Reference (PMID)": "Lin KP, et al., 2011, PMID: 22206013",
+        "Family Ethnicity": "Not Hispanic or Latino",
+        "Family Phenotypes": "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "7",
+        "# Unaff": "3",
+        "LOD Score": "Calculated:1.81",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Candidate gene sequencing"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "30124830",
+      "label": "H09 (H9.IV-1)",
+      "points": 0.6,
+      "fields": {
+        "Family (Proband) Label": "H09 (H9.IV-1)",
+        "Reference (PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "2",
+        "# Unaff": "1",
+        "LOD Score": "Calculated:0.6",
+        "LOD Score Counted": "No",
+        "Sequencing Method": ""
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "30124830",
+      "label": "L21 (L21.III-46)",
+      "points": 1.81,
+      "fields": {
+        "Family (Proband) Label": "L21 (L21.III-46)",
+        "Reference (PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "6",
+        "# Unaff": "7",
+        "LOD Score": "Calculated:1.81",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Candidate gene sequencing"
+      }
+    },
+    {
+      "category": "segregation",
+      "pmid": "30124830",
+      "label": "H19 (H19.III-3)",
+      "points": 1.2,
+      "fields": {
+        "Family (Proband) Label": "H19 (H19.III-3)",
+        "Reference (PMID)": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "Family Ethnicity": "Unknown",
+        "Family Phenotypes": "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+        "# Aff": "5",
+        "# Unaff": "1",
+        "LOD Score": "Calculated:1.2",
+        "LOD Score Counted": "Yes",
+        "Sequencing Method": "Candidate gene sequencing"
+      }
+    }
+  ],
+  "experimental_evidence": [
+    {
+      "category": "experimental:Rescue Non-human model organism",
+      "pmid": "22009580",
+      "label": "Rescue in Yeast",
+      "points": 1.0,
+      "fields": {
+        "Label": "Rescue in Yeast",
+        "Experimental Category": "Rescue Non-human model organism",
+        "Reference": "McLaughlin HM, et al., 2012, PMID: 22009580",
+        "Explanation": "Viability displayed by growth on media.",
+        "Score Status": "Score",
+        "Points (default points)": "1 (2)",
+        "Reason for Changed Score": "phenotype is not specific to neuropathy"
+      }
+    },
+    {
+      "category": "experimental:Model Systems Non-human model organism",
+      "pmid": "30124830",
+      "label": "Zebrafish Model",
+      "points": 1.0,
+      "fields": {
+        "Label": "Zebrafish Model",
+        "Experimental Category": "Model Systems Non-human model organism",
+        "Reference": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "Explanation": "motor neurons are affected in both model and humans",
+        "Score Status": "Score",
+        "Points (default points)": "1 (2)",
+        "Reason for Changed Score": "model is not representative of autosomal dominant mode of inheritance"
+      }
+    },
+    {
+      "category": "experimental:Rescue Non-human model organism",
+      "pmid": "30124830",
+      "label": "Rescue in Yeast",
+      "points": 1.0,
+      "fields": {
+        "Label": "Rescue in Yeast",
+        "Experimental Category": "Rescue Non-human model organism",
+        "Reference": "Weterman MAJ, et al., 2018, PMID: 30124830",
+        "Explanation": "Growth on media.",
+        "Score Status": "Score",
+        "Points (default points)": "1 (2)",
+        "Reason for Changed Score": "phenotype is not specific to neuropathy"
+      }
+    }
+  ],
   "raw": {
     "symbol": "AARS1",
     "hgnc_id": "HGNC:20",
@@ -34,6 +380,532 @@
     "animal_model_only": 0,
     "report_id": "92de3832-c272-4993-8586-288c6331dec2",
     "released": "03/14/2024",
-    "date": "2024-03-14T16:00:00.000Z"
+    "date": "2024-03-14T16:00:00.000Z",
+    "structured_tables": [
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Gene-Disease Validity Details"
+          ]
+        ]
+      },
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "Evidence Summary:",
+            "AARS1 was first reported in relation to autosomal dominant Charcot-Marie-Tooth disease type 2N in 2010 (Latour et al., PMID:20045102). Per criteria outlined by the ClinGen Lumping and Splitting Working Group, we found differences in inheritance pattern AND/OR phenotypic variability. Therefore, the following disease entities have been split into multiple disease entities, Charcot-Marie-Tooth, axonal, type 2N (OMIM:613287), Developmental and epileptic encephalopathy 29 (OMIM: 616339), and Trichothiodystrophy 8, nonphotosensitive (OMIM: 619691). Age of onset for CMT2N ranges from adolescence to early adulthood and the phenotype consists of reduced or absent tendon reflexes, distal motor weakness, and often sensory disturbances. Electromyographic studies demonstrate sensory and motor axonal neuropathy. Five missense variants that have been reported in seven probands in four publications (PMIDs: 20045102, 22009580, 22206013, 30124830) are included in this curation. The mechanism of pathogenicity appears to be gain of function. This gene-disease relationship is also supported by aminoacylation assays, rescue experiments in yeast, and a zebrafish model (PMIDs: 22009580, 33753480, 30124830). McLaughlin et al., 2012 demonstrated a reduction in AARS enzyme activity by measuring aminoacylation of tRNA(Ala) by WT, N71Y, and R329H AARS enzymes. Additionally, ALA1 null Saccharomyces cerevisiae were transfected with WT, N71Y, or R329H ALA1, or an empty vector and yeast viability measured. N71Y and R329H ALA1 were unable to rescue the ALA1 null yeast. This experiment was repeated by Waterman et al., 2018 for three more variants, showing that the R326W and S627L variants are also unable to rescue ALA1 null yeast, while the E337K variant increased growth when compared to WT ALA1. Waterman et al., used a morpholino zebrafish model to further investigate the R326W, S627L, and E337K mutations. Injections of mutant mRNA produced toxicity in Zebrafish embryos and showed an irregular and less well defined pattern of nerves across each somite, which equal injections of WT mRNA did not produce. In summary, there is definitive evidence supporting the relationship between AARS1 and autosomal dominant Charcot-Marie-Tooth disease axonal type 2N. This has been repeatedly demonstrated in both the research and clinical diagnostic settings, and has been upheld over time. This classification was approved by the ClinGen Charcot-Marie-Tooth disease GCEP on the meeting date September 12, 2023 (SOP Version 9). Gene Clinical Validity Standard Operating Procedures (SOP) - SOP10"
+          ]
+        ]
+      },
+      {
+        "label": "genetic_summary",
+        "headers": [],
+        "rows": [
+          [
+            "Genetic Evidence",
+            "Case-Level Data",
+            "Evidence Type",
+            "Case Information Type",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Default (per variant)",
+            "Range (per variant)",
+            "Variant Count",
+            "Proband Count",
+            "Total (Max)",
+            "Counted"
+          ],
+          [
+            "Variant Evidence",
+            "Autosomal Dominant or X-linked Disorder",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            "7",
+            "7",
+            "7 (12)",
+            "7"
+          ],
+          [
+            "Autosomal Recessive Disease",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            ""
+          ],
+          [
+            "Segregation Evidence",
+            "",
+            "Range",
+            "Summed LOD",
+            "Family Count",
+            "2 (3)",
+            "2"
+          ],
+          [
+            "Candidate gene sequencing",
+            "0-3",
+            "8.43",
+            "5"
+          ],
+          [
+            "Exome/genome or all genes sequenced in linkage region",
+            "4.77",
+            "1"
+          ],
+          [
+            "Total Summed LOD Score",
+            "13.2",
+            ""
+          ],
+          [
+            "Case-Control Data",
+            "Case-Control Study Type",
+            "Case-Control Quality Criteria",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Points/Study",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Single Variant Analysis",
+            "1. Variant Detection Methodology 2. Power 3. Bias and confounding 4. Statistical Significance",
+            "0-6",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Aggregate Variant Analysis",
+            "0-6",
+            "",
+            ""
+          ],
+          [
+            "Total Genetic Evidence Points (Maximum 12)",
+            "9"
+          ],
+          [
+            "Experimental Evidence",
+            "Evidence Category",
+            "Evidence Type",
+            "Guidelines",
+            "",
+            "Points"
+          ],
+          [
+            "Default",
+            "Range",
+            "Max",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Function",
+            "Biochemical Function",
+            "0.5",
+            "0 - 2",
+            "2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Protein Interaction",
+            "0.5",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Expression",
+            "0.5",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Functional Alteration",
+            "Patient cells",
+            "1",
+            "0 - 2",
+            "2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Non-patient cells",
+            "0.5",
+            "0 - 1",
+            "",
+            ""
+          ],
+          [
+            "Models",
+            "Non-human model organism",
+            "2",
+            "0 - 4",
+            "4",
+            "1",
+            "1",
+            "3"
+          ],
+          [
+            "Cell culture model",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Rescue",
+            "Rescue in human",
+            "2",
+            "0 - 4",
+            "",
+            ""
+          ],
+          [
+            "Rescue in non-human model organism",
+            "2",
+            "0 - 4",
+            "2",
+            "2"
+          ],
+          [
+            "Rescue in cell culture model",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Rescue in patient cells",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Total Experimental Evidence Points (Maximum 6)",
+            "3"
+          ]
+        ]
+      },
+      {
+        "label": "case_level_variant",
+        "headers": [
+          "ProbandLabel",
+          "VariantType",
+          "Variant",
+          "Reference(PMID)",
+          "ScoreStatus",
+          "ProbandPoints(defaultpoints)",
+          "ProbandCountedPoints",
+          "Explanation",
+          "ProbandSex",
+          "ProbandAge",
+          "ProbandEthnicity",
+          "ProbandPhenotypes",
+          "ProbandPreviousTesting",
+          "ProbandMethodsofDetection",
+          "FunctionalData(Explanation)",
+          "De Novo(paternity/maternityconfirmed)"
+        ],
+        "rows": [
+          [
+            "IV.13",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+            "Latour P, et al., 2010, PMID: 20045102",
+            "Score",
+            "0.75 (0.5)",
+            "0.75",
+            "hotspot",
+            "Female",
+            "Age of Onset: 25 Years",
+            "Unknown",
+            "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "",
+            "Method 1:Linkage analysis Method 2:Genotyping Description of genotyping method: Sequencing of coding exons and linkage analysis were negative for all CMT2 and DI-CMT genes known to date. A genome-wide scan was performed with the Affymetrix Genome-Wide Human SNP 6.0 Array.",
+            "Yes (aminoacylation assay and rescue experiments in yeast)",
+            "No"
+          ],
+          [
+            "II.1",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+            "Latour P, et al., 2010, PMID: 20045102",
+            "Score",
+            "0.75 (0.5)",
+            "0.75",
+            "hotspot",
+            "Unknown",
+            "Age of Onset: 14 Years",
+            "Unknown",
+            "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "",
+            "Method 1:Sanger sequencing Description of genotyping method: candidate gene sequencing",
+            "Yes (aminoacylation assay and rescue experiments in yeast)",
+            "No"
+          ],
+          [
+            "McLaughlin family CMT243",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.986G>A (p.Arg329His) Clingen Allele Registry: CA254396",
+            "McLaughlin HM, et al., 2012, PMID: 22009580",
+            "Score",
+            "1 (0.5)",
+            "1",
+            "hotspot (+0.5)",
+            "Unknown",
+            "",
+            "Unknown",
+            "HPO terms(s): Gait disturbance (HP:0001288) Pes cavus (HP:0001761) Sensorineural hearing impairment (HP:0000407)",
+            "",
+            "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+            "Yes (aminoacylation assays and rescue experiment in yeast)",
+            "No"
+          ],
+          [
+            "Patient 1 (II.1)",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.211A>T (p.Asn71Tyr) Clingen Allele Registry: CA259750",
+            "Lin KP, et al., 2011, PMID: 22206013",
+            "Score",
+            "1 (0.5)",
+            "1",
+            "case level variant evidence (+0.5): in vitro studies demonstrate loss of enzyme activity via aminoacylation assay.",
+            "Male",
+            "Age of Onset: 30 Years",
+            "Not Hispanic or Latino",
+            "HPO terms(s): Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "",
+            "Method 1:Sanger sequencing Description of genotyping method: Mutational analyses of the MFN2, RAB7, TRPV4, GARS, NEFL, HSPB1, MPZ, GDAP1, HSPB8, DNM2, AARS and YARS genes were performed by PCR amplification",
+            "Yes (aminoacylation assay and rescue experiments in yeast)",
+            "No"
+          ],
+          [
+            "H19.III-3",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.1009G>A (p.Glu337Lys) Clingen Allele Registry: CA396564214",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Score",
+            "1 (0.5)",
+            "1",
+            "hotspot (+0.5)",
+            "Male",
+            "Age of Onset: 7 Years",
+            "Unknown",
+            "",
+            "",
+            "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+            "Yes (yeast rescue experiments and zebrafish model)",
+            "No"
+          ],
+          [
+            "L21.III-46",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.976C>T (p.Arg326Trp) Clingen Allele Registry: CA8140959",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Score",
+            "1.5 (0.5)",
+            "1.5",
+            "hotspot (+0.5); case level variant evidence (+0.5) variant unable to rescue the ALA1 null yeast, confirming protein dysfunction.",
+            "Female",
+            "Age of Onset: 35 Years",
+            "Unknown",
+            "HPO terms(s): Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "",
+            "Method 1:Next generation sequencing panels Method 2:Sanger sequencing",
+            "Yes (yeast rescue experiments and zebrafish model)",
+            "No"
+          ],
+          [
+            "H9.IV-1",
+            "Other variant type",
+            "NM_001605.3(AARS1):c.1880C>T (p.Ser627Leu) Clingen Allele Registry: CA396558125",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Score",
+            "1 (0.5)",
+            "1",
+            "case level variant evidence (+0.5) variant unable to rescue the ALA1 null yeast, confirming protein dysfunction.",
+            "Female",
+            "Age of Report: 26 Years",
+            "Unknown",
+            "HPO terms(s): Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "",
+            "Method 1:Sanger sequencing Method 2:Next generation sequencing panels Description of genotyping method: A custom-made sequence capture containing all exons of known CMT-associated genes, followed by next generation sequencing",
+            "Yes (rescue experiment in yeast and injections of mutant mRNA in zebrafish)",
+            "No"
+          ]
+        ]
+      },
+      {
+        "label": "segregation",
+        "headers": [
+          "Family (Proband) Label",
+          "Reference (PMID)",
+          "Family Ethnicity",
+          "Family Phenotypes",
+          "# Aff",
+          "# Unaff",
+          "LOD Score",
+          "LOD Score Counted",
+          "Sequencing Method"
+        ],
+        "rows": [
+          [
+            "family 2 (II.1)",
+            "Latour P, et al., 2010, PMID: 20045102",
+            "Unknown",
+            "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "2",
+            "2",
+            "Calculated:1.2",
+            "Yes",
+            "Candidate gene sequencing"
+          ],
+          [
+            "family 1 (IV.13)",
+            "Latour P, et al., 2010, PMID: 20045102",
+            "Unknown",
+            "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "17",
+            "6",
+            "Published:4.77",
+            "Yes",
+            "Exome, genome, or all genes sequenced in linkage region"
+          ],
+          [
+            "CMT243 (McLaughlin family CMT243)",
+            "McLaughlin HM, et al., 2012, PMID: 22009580",
+            "Unknown",
+            "HPO terms(s) Gait disturbance (HP:0001288) Pes cavus (HP:0001761) Sensorineural hearing impairment (HP:0000407)",
+            "9",
+            "8",
+            "Calculated:2.41",
+            "Yes",
+            "Candidate gene sequencing"
+          ],
+          [
+            "Lin patient 1 family (Patient 1 (II.1))",
+            "Lin KP, et al., 2011, PMID: 22206013",
+            "Not Hispanic or Latino",
+            "HPO terms(s) Diminished deep tendon reflex (HP:0001315) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "7",
+            "3",
+            "Calculated:1.81",
+            "Yes",
+            "Candidate gene sequencing"
+          ],
+          [
+            "H09 (H9.IV-1)",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Unknown",
+            "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "2",
+            "1",
+            "Calculated:0.6",
+            "No",
+            ""
+          ],
+          [
+            "L21 (L21.III-46)",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Unknown",
+            "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "6",
+            "7",
+            "Calculated:1.81",
+            "Yes",
+            "Candidate gene sequencing"
+          ],
+          [
+            "H19 (H19.III-3)",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Unknown",
+            "HPO terms(s) Distal lower limb muscle weakness (HP:0009053) Distal sensory impairment (HP:0002936)",
+            "5",
+            "1",
+            "Calculated:1.2",
+            "Yes",
+            "Candidate gene sequencing"
+          ]
+        ]
+      },
+      {
+        "label": "experimental",
+        "headers": [
+          "Label",
+          "Experimental Category",
+          "Reference",
+          "Explanation",
+          "Score Status",
+          "Points (default points)",
+          "Reason for Changed Score"
+        ],
+        "rows": [
+          [
+            "Rescue in Yeast",
+            "Rescue Non-human model organism",
+            "McLaughlin HM, et al., 2012, PMID: 22009580",
+            "Viability displayed by growth on media.",
+            "Score",
+            "1 (2)",
+            "phenotype is not specific to neuropathy"
+          ],
+          [
+            "Zebrafish Model",
+            "Model Systems Non-human model organism",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "motor neurons are affected in both model and humans",
+            "Score",
+            "1 (2)",
+            "model is not representative of autosomal dominant mode of inheritance"
+          ],
+          [
+            "Rescue in Yeast",
+            "Rescue Non-human model organism",
+            "Weterman MAJ, et al., 2018, PMID: 30124830",
+            "Growth on media.",
+            "Score",
+            "1 (2)",
+            "phenotype is not specific to neuropathy"
+          ]
+        ]
+      }
+    ]
   }
 }

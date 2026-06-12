@@ -61,8 +61,8 @@ extract: ## LLM rule extraction -> rules JSON
 	$(UV) run clingen-sop extract --version $(or $(VERSION),v12)
 build-kb: ## Build the SQLite RAG knowledge base
 	$(UV) run clingen-sop build-kb --version $(or $(VERSION),v12)
-scrape: ## Scrape example ClinGen curations (SOP filter optional)
-	$(UV) run clingen-sop scrape --sop SOP12 --limit 25
+scrape: ## Scrape example ClinGen curations (set SOP=SOPxx; PLAYWRIGHT=1 for structured tables)
+	$(UV) run clingen-sop scrape $(if $(SOP),--sop $(SOP),) --limit $(or $(LIMIT),25) $(if $(PLAYWRIGHT),--playwright,)
 schemas: ## Export JSON Schema artifacts to schemas/
 	$(UV) run clingen-sop export-schemas
 mcp-serve: ## Start the MCP server over the knowledge base (stdio)

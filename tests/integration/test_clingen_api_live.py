@@ -28,3 +28,26 @@ def test_live_expand_has_evidence_summary() -> None:
     html = client.fetch_expand_html(rows[0]["perm_id"])
     client.close()
     assert evidence_summary(html) is not None
+
+
+def test_live_playwright_extracts_structured_tables() -> None:
+    """Render a curation page and confirm structured scoring tables are extracted.
+
+    Requires the `playwright` extra and a browser (bundled Chromium or system Chrome).
+    """
+    pytest.importorskip("playwright")
+    from clingen_sop_extract.scraping.curation_tables import map_curation_tables
+    from clingen_sop_extract.scraping.playwright_scraper import scrape_curation_html
+
+    url = (
+        "https://search.clinicalgenome.org/kb/gene-validity/"
+        "CGGV:assertion_f3506b96-62af-41c1-a194-19b1e88d1cdd-2024-11-06T170000.000Z"
+    )
+    rendered = scrape_curation_html(url)
+    scores, genetic, experimental, structured = map_curation_tables(
+        rendered["headings"], rendered["tables"]
+    )
+    assert genetic, "expected per-proband genetic evidence rows"
+    assert experimental, "expected experimental evidence rows"
+    assert scores.experimental_total is not None
+    assert any(t["label"] == "case_level_variant" for t in structured)

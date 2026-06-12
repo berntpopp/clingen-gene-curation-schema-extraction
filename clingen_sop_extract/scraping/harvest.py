@@ -50,12 +50,19 @@ def harvest_curations(
                 logger.warning("expand_failed", perm_id=cur.perm_id, error=str(exc)[:200])
             time.sleep(settings.request_delay_s)
 
-        if use_playwright and cur.perm_id:
+        if use_playwright and cur.url:
             try:
-                from clingen_sop_extract.scraping.playwright_scraper import scrape_detail_tables
+                from clingen_sop_extract.scraping.curation_tables import map_curation_tables
+                from clingen_sop_extract.scraping.playwright_scraper import scrape_curation_html
 
-                tables = scrape_detail_tables(cur.url or cur.perm_id, settings=settings)
-                cur.raw["structured_tables"] = tables
+                rendered = scrape_curation_html(cur.url, settings=settings)
+                scores, genetic, experimental, structured = map_curation_tables(
+                    rendered["headings"], rendered["tables"]
+                )
+                cur.scores = scores
+                cur.genetic_evidence = genetic
+                cur.experimental_evidence = experimental
+                cur.raw["structured_tables"] = structured
             except Exception as exc:
                 logger.warning("playwright_failed", perm_id=cur.perm_id, error=str(exc)[:200])
 

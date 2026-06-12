@@ -90,12 +90,27 @@ committed so the contract — and its evolution — is diffable.
 
 ## ClinGen example curations
 
-ClinGen exposes a JSON API (`/api/validity`) whose rows carry a `sop` field, plus
-a server-rendered `expand` fragment (evidence summary). The reproducible default
-path uses the API; the structured per-evidence scoring tables are rendered
-client-side, so an **optional** Playwright path captures those. (As of the build,
-SOP12 has no released curations yet — the latest released SOP in the data is
-SOP11 — so the demo harvests recent curations regardless of SOP.)
+Two complementary sources, by what each exposes:
+
+1. **JSON API** (`/api/validity`) — the listing (each row carries `sop`,
+   classification, gene/disease/MOI) plus a server-rendered `expand` fragment
+   (the prose evidence summary). No browser needed; fully reproducible.
+2. **Playwright** (`scraping/playwright_scraper.py` + the pure mapping in
+   `curation_tables.py`) — the per-curation **structured scoring tables** are
+   rendered client-side (they are *not* in the `expand` fragment), so a headless
+   browser renders the detail page and extracts: the scoring totals from the
+   section headings (genetic proband-counted points, total LOD, experimental
+   total), the genetic summary matrix, per-proband variant evidence
+   (proband/variant/PMID/score), segregation (LOD), case-control, and
+   experimental evidence. These map onto `Curation.scores`,
+   `genetic_evidence[]`, `experimental_evidence[]`, and labelled
+   `raw.structured_tables`. Verified against the example assertion in the brief.
+
+The browser uses bundled Chromium when available and falls back to the system
+Chrome channel (`CLINGEN_SOP_PLAYWRIGHT_CHANNEL`). As of the build, SOP12 has no
+released curations yet (latest released is SOP11), so the demo harvests recent
+curations regardless of SOP; the committed examples under `data/curations/` carry
+the full structured scoring extracted via Playwright.
 
 ## Compatibility with gene-curator
 

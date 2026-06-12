@@ -55,6 +55,10 @@ class Settings(BaseSettings):
     user_agent: str = Field(
         default="clingen-sop-extract/0.1 (research; +https://github.com/)",
     )
+    playwright_channel: str | None = Field(
+        default=None,
+        description="Browser channel for Playwright (e.g. 'chrome'); None = bundled Chromium.",
+    )
 
     # --- Knowledge base ---
     enable_embeddings: bool = Field(default=False)

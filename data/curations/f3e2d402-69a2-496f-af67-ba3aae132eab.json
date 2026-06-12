@@ -15,9 +15,338 @@
   "date": "2024-09-17T16:00:00.000Z",
   "url": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f3e2d402-69a2-496f-af67-ba3aae132eab-2024-09-17T160000.000Z",
   "evidence_summary": "ABCA3 was first reported in relation to autosomal recessive interstitial lung disease due to ABCA3 dysfunction in 2004 (Shulenin et al., PMID: 15044640). ABCA3 encodes the ATP-binding cassette protein A3 which is primarily expressed in the alveolar type 2 cells of the lung and functions as a phospholipid transporter to move phospholipids into the lamellar body. Individuals with variants in ABCA3 are often reported to have surfactant deficiency, respiratory distress, and failure in the neonatal period or in infancy, but variants have also been found in older children and adults with isolated chronic interstitial lung disease (PMID: 19220077). Of note, ABCA3 has also been seen in monoallelic cases of ILD where another variant was also present (SFTPC p.I73T), but ABCA3 was described as a modifier gene in those cases and they were not included in this curation (PMIDs: 17597647, 20371530). Fourteen variants (10 missense, 2 nonsense, 1 frameshift, 1 canonical splice site) that have been reported in 10 probands in 2 publications (PMIDs: 15044640, 32238781) are included in this curation. c.875A>T (p.Glu292Val) has been identified as a common variant seen in numerous patients with varying phenotypes (PMID: 32238781). More evidence is available in the literature, but the maximum score for genetic evidence has been reached. The mechanism of pathogenicity is reported to be loss of function. This gene-disease relationship is also supported by the biochemical function being shared with other known genes (SFTPB and SFTPC) in the disease of interest (PMID: 19220077), expression data showing high expression in lung tissue (PMID: 23715323), functional alteration assays modeling the disrupted intracellular trafficking and impaired ATPase-mediated phospholipid transport into the lamellar bodies of ABCA3 variants in A549 cells (PMID: 32196812) mouse models that exhibit respiratory failure, neonatal death, and abnormal lamellar bodies similar to the human phenotype (PMIDs: 17142808, 17577581, 17267394), and cell culture models displaying abnormal-appearing lamellar body–like vesicles with significantly smaller vesicle diameters (P < 0.001) compared to WT (PMID: 32692933). In summary, there is definitive evidence supporting the relationship between ABCA3 and autosomal recessive interstitial lung disease due to ABCA3 dysfunction. This has been repeatedly demonstrated in both the research and clinical diagnostic settings and has been upheld over time. This classification was approved by the ClinGen Interstitial Lung Disease GCEP on September 17, 2024 (SOP Version 10).",
-  "scores": null,
-  "genetic_evidence": [],
-  "experimental_evidence": [],
+  "scores": {
+    "genetic_total": null,
+    "experimental_total": 6.0,
+    "total": null,
+    "case_level": 13.9,
+    "segregation": 0.0,
+    "case_control": null,
+    "function": null,
+    "functional_alteration": null,
+    "models": null,
+    "rescue": null,
+    "extra": {}
+  },
+  "genetic_evidence": [
+    {
+      "category": "case_level:Other variant type Predicted or proven null",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 5",
+      "points": 2.5,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 5",
+        "VariantType": "Other variant type Predicted or proven null",
+        "Variant": "NM_001089.3(ABCA3):c.4739T>C (p.Leu1580Pro) ClinGen Allele Registry: CA394305223 NM_001089.3(ABCA3):c.4551dup (p.Gly1518TrpfsTer2) ClinGen Allele Registry: CA2695202128",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640 Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.5 (0.5) 2 (2)",
+        "ProbandCountedPoints": "2.5",
+        "Explanation": "Absent from gnomAD v4.0.0 This frameshift variant, Gly1518TrpfsTer2, occurs in exon 30/33. Absent from gnomAD v4.0.0",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Death: 1 Months",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "Yes (Transient expression in HEK293 cells showed that L1580P mutant proteins were localized to intracellular vesicle membrane accompanied by processing of oligosaccharide from high mannose type to complex type as found in wild-type ABCA3 protein. However, vanadate-induced nucleotide trapping analysis revealed ATP hydrolysis activity to be significantly decreased along with moderate decrease in ATP binding in L1580P mutant ABCA3 proteins compared with wild type (PMID: 16959783)) Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. 4552insT remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+        "De Novo(paternity/maternityconfirmed)": "Unknown Unknown"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 9",
+      "points": 0.5,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 9",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.4658T>C (p.Leu1553Pro) ClinGen Allele Registry: CA119215",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "0.5 (1)",
+        "ProbandCountedPoints": "0.5",
+        "Explanation": "Absent in gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Death: 1 Months",
+        "ProbandEthnicity": "Not Hispanic or Latino",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: Clinical or radiographic findings (or both) that were consistent with surfactant deficiency. Abnormal lamellar bodies",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. Leu1553Pro remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+        "De Novo(paternity/maternityconfirmed)": "Unknown"
+      }
+    },
+    {
+      "category": "case_level:Predicted or proven null",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 1",
+      "points": 3.0,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 1",
+        "VariantType": "Predicted or proven null",
+        "Variant": "NM_001089.3(ABCA3):c.3426G>A (p.Trp1142Ter) ClinGen Allele Registry: CA119212",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "3 (4)",
+        "ProbandCountedPoints": "3",
+        "Explanation": "This nonsense variant, (W1142*), occurs in exon 23/33. MAF=0.000007195 with 3/416960 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Death: Months",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: Clinical or radiographic findings (or both) that were consistent with surfactant deficiency. Absence of normally formed lamellar bodies with numerous irregular electron dense bodies within the type II pneumocytes",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. W1142X was predominantly localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+        "De Novo(paternity/maternityconfirmed)": "Unknown"
+      }
+    },
+    {
+      "category": "case_level:Other variant type",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 3",
+      "points": 0.5,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 3",
+        "VariantType": "Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.302T>C (p.Leu101Pro) ClinGen Allele Registry: CA119214",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "0.5 (1)",
+        "ProbandCountedPoints": "0.5",
+        "Explanation": "This missense variant, L101P, occurs in exon 5/33. Absent from gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Death: 1 Months",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. L101P was remained localized at the ER with impaired processing of oligosaccharide. Additionally, ATP binding and ATP hydrolysis activities as well as intracellular trafficking were impaired in the L101P mutant protein (PMID: 16959783))",
+        "De Novo(paternity/maternityconfirmed)": "Unknown"
+      }
+    },
+    {
+      "category": "case_level:Predicted or proven null",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 15",
+      "points": 2.0,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 15",
+        "VariantType": "Predicted or proven null",
+        "Variant": "NM_001089.3(ABCA3):c.4909+1G>A ClinGen Allele Registry: CA394304081",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "2 (3)",
+        "ProbandCountedPoints": "2",
+        "Explanation": "This splice site variant, c.4909+1G>A, occurs in exon 31/33. Absent from gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Death: 1 Months",
+        "ProbandEthnicity": "Not Hispanic or Latino",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "No",
+        "De Novo(paternity/maternityconfirmed)": "Unknown"
+      }
+    },
+    {
+      "category": "case_level:Predicted or proven null",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 14",
+      "points": 3.0,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 14",
+        "VariantType": "Predicted or proven null",
+        "Variant": "NM_001089.3(ABCA3):c.316C>T (p.Arg106Ter) ClinGen Allele Registry: CA394351658",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score",
+        "ProbandPoints(defaultpoints)": "3 (3)",
+        "ProbandCountedPoints": "3",
+        "Explanation": "This nonsense variant occurs in exon 5/33. MAF=0.000002698 with 3/1111966 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Death: 1 Months",
+        "ProbandEthnicity": "Not Hispanic or Latino",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "No",
+        "De Novo(paternity/maternityconfirmed)": "Unknown"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "15044640",
+      "label": "Shulenin Patient 7",
+      "points": 1.0,
+      "fields": {
+        "ProbandLabel": "Shulenin Patient 7",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.2945T>C (p.Leu982Pro) ClinGen Allele Registry: CA394323151 NM_001089.3(ABCA3):c.3661G>A (p.Gly1221Ser) ClinGen Allele Registry: CA394315284",
+        "Reference(PMID)": "Shulenin S, et al., 2004, PMID: 15044640 Shulenin S, et al., 2004, PMID: 15044640",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.5 (0.5) 0.5 (0.5)",
+        "ProbandCountedPoints": "1",
+        "Explanation": "MAF=0.00001470 with 1/68028 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0 MAF=0.000002856 with 1/350084 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Death: 3 Months",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+        "ProbandPreviousTesting": "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+        "ProbandMethodsofDetection": "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+        "FunctionalData(Explanation)": "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. Leu982Pro remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783)) Yes (Transient expression in HEK293 cells showed that Gly1221Ser mutant proteins were localized to intracellular vesicle membrane accompanied by processing of oligosaccharide from high mannose type to complex type as found in wild-type ABCA3 protein. However, vanadate-induced nucleotide trapping analysis revealed ATP hydrolysis activity to be significantly decreased in Gly1221Ser mutant ABCA3 proteins compared with wild type (PMID: 16959783))",
+        "De Novo(paternity/maternityconfirmed)": "Unknown Unknown"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "32238781",
+      "label": "Klay Patient 1",
+      "points": 0.6,
+      "fields": {
+        "ProbandLabel": "Klay Patient 1",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.838C>T (p.Arg280Cys) ClinGen Allele Registry: CA7841504 NM_001089.3(ABCA3):c.875A>T (p.Glu292Val) ClinGen Allele Registry: CA203885",
+        "Reference(PMID)": "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.5 (0.5) 0.1 (0.5)",
+        "ProbandCountedPoints": "0.6",
+        "Explanation": "This missense variant, R280C, occurs in exon 8/33. MAF=0.0004168 with 25/59978 alleles in the Admixed American population and 0 homozygotes in gnomAD v4.0.0 This missense variant, E292V, occurs in exon 9/33. MAF=0.005788 with 6829/1179822 alleles in the European NF population and 20 homozygotes in gnomAD v4.0.0. Down-scored due to the number of homozygotes in gnomAD.",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 19 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Abnormal cellular composition of bronchoalveolar fluid (HP:0032974) Dyspnea (HP:0002094) Emphysema (HP:0002097) Exposure to birds (HP:0034981) Ground-glass opacification (HP:0025179) Free text: diffuse fibrosis with chronic inflammation, drug-induced ILD, forced vital capacity (FVC) was 88% and diffusing capacity of carbon monoxide (DLCO) 46%, 31% eosinophils were found in the bronchoalveolar lavage (BAL), mild AEC2 hyperplasia found on lung biopsy with accumulation of alveolar macrophages",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Description of genotyping method: n/a",
+        "FunctionalData(Explanation)": "Yes (Weichert et al. (2011) demonstrated that human alveolar epithelial A549 cells expressing the p.Arg280Cys variant partially impaired transport of the ABCA3 protein through the endoplasmic reticulum (ER) leading to retention in the ER compared to wild type. PMID: 21214890) Yes (Functional studies demonstrated that the p.Glu292Val variant exhibits correct cellular localization but moderately impaired transport function, and induces loss of epithelial cell differentiation in lung alveolar epithelia type II cells (Matsumura et al. 2008; Kaltenborn et al. 2011). PMIDs: 18676873, 22434821)",
+        "De Novo(paternity/maternityconfirmed)": "No No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "32238781",
+      "label": "Klay Patient 3",
+      "points": 0.2,
+      "fields": {
+        "ProbandLabel": "Klay Patient 3",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.1675G>A (p.Gly559Arg) ClinGen Allele Registry: CA276830099 NM_001089.3(ABCA3):c.4745C>G (p.Thr1582Ser) ClinGen Allele Registry: CA7840019",
+        "Reference(PMID)": "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.1 (0.1) 0.1 (0.1)",
+        "ProbandCountedPoints": "0.2",
+        "Explanation": "This missense variant, G559R, occurs in exon 14/33. MAF=0.000005932 with 7/1180002 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0 This missense variant, G559R, occurs in exon 31/33. MAF=0.0001208 with 11/91086 alleles in the South Asian population and 0 homozygotes in gnomAD v4.0.0",
+        "ProbandSex": "Male",
+        "ProbandAge": "Age of Onset: 77 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Chronic pulmonary obstruction (HP:0006510) Crackles (HP:0030830) Exposure history (HP:4000110) Fibrotic non-specific interstitial pneumonia (HP:0033585) Nodular pattern on pulmonary HRCT (HP:0025392) Organizing pneumonia (HP:0033670) Usual interstitial pneumonia (HP:0031950) Free text: history of smoking (20-pk years), FVC of 87% and DLCO of 63%, possible UIP pattern, fibrosis is slowly progressive under azathioprine",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Description of genotyping method: n/a",
+        "FunctionalData(Explanation)": "No No",
+        "De Novo(paternity/maternityconfirmed)": "No No"
+      }
+    },
+    {
+      "category": "case_level:Other variant type Other variant type",
+      "pmid": "32238781",
+      "label": "Klay Patient 2",
+      "points": 0.6,
+      "fields": {
+        "ProbandLabel": "Klay Patient 2",
+        "VariantType": "Other variant type Other variant type",
+        "Variant": "NM_001089.3(ABCA3):c.875A>T (p.Glu292Val) ClinGen Allele Registry: CA203885 NM_001089.3(ABCA3):c.4451G>C (p.Arg1484Pro) ClinGen Allele Registry: CA394307217",
+        "Reference(PMID)": "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+        "ScoreStatus": "Score Score",
+        "ProbandPoints(defaultpoints)": "0.5 (0.5) 0.1 (0.1)",
+        "ProbandCountedPoints": "0.6",
+        "Explanation": "This missense variant, E292V, occurs in exon 9/33. MAF=0.005788 with 6829/1179822 alleles in the European NF population and 20 homozygotes in gnomAD v4.0.0 This missense variant, R1481P, occurs in exon 29/33. Absent in gnomAD v4.0.0",
+        "ProbandSex": "Female",
+        "ProbandAge": "Age of Onset: 61 Years",
+        "ProbandEthnicity": "",
+        "ProbandPhenotypes": "HPO terms(s): Acute infectious pneumonia (HP:0011949) Bronchiolitis obliterans (HP:0011946) Cystic pattern on pulmonary HRCT (HP:0025394) Dyspnea (HP:0002094) Fever (HP:0001945) Ground-glass opacification (HP:0025179) Organizing pneumonia (HP:0033670) Pulmonary fibrosis (HP:0002206) Usual interstitial pneumonia (HP:0031950) Free text: influenza type A and coronavirus-related pneumonia worsened dyspnea, FVC of 49% and a DLCO of 38%",
+        "ProbandPreviousTesting": "",
+        "ProbandMethodsofDetection": "Description of genotyping method: n/a",
+        "FunctionalData(Explanation)": "Yes (Functional studies demonstrated that the p.Glu292Val variant exhibits correct cellular localization but moderately impaired transport function, and induces loss of epithelial cell differentiation in lung alveolar epithelia type II cells (Matsumura et al. 2008; Kaltenborn et al. 2011). PMIDs: 18676873, 22434821) No",
+        "De Novo(paternity/maternityconfirmed)": "No No"
+      }
+    }
+  ],
+  "experimental_evidence": [
+    {
+      "category": "experimental:Model Systems Non-human model organism",
+      "pmid": "17142808",
+      "label": "ABCA3 Null Mice",
+      "points": 3.0,
+      "fields": {
+        "Label": "ABCA3 Null Mice",
+        "Experimental Category": "Model Systems Non-human model organism",
+        "Reference": "Fitzgerald ML, et al., 2007, PMID: 17142808",
+        "Explanation": "KO mice exhibit respiratory failure, neonatal death, and abnormal lamellar bodies similar to the human phenotype",
+        "Score Status": "Score",
+        "Points (default points)": "3 (2)",
+        "Reason for Changed Score": "Independent studies produced similar results for mouse models that recapitulate the human disease state showing respiratory failure, neonatal death, and abnormal lamellar bodies (PMIDs: 17577581, 17267394)"
+      }
+    },
+    {
+      "category": "experimental:Biochemical Function A",
+      "pmid": "19220077",
+      "label": "Surfactant Dysfunction Genes",
+      "points": 0.5,
+      "fields": {
+        "Label": "Surfactant Dysfunction Genes",
+        "Experimental Category": "Biochemical Function A",
+        "Reference": "Wert SE, et al., 2009, PMID: 19220077",
+        "Explanation": "SFTPB and SFTPC have both been curated for surfactant metabolism dysfunction and found to have definitive classifications.",
+        "Score Status": "Score",
+        "Points (default points)": "0.5 (0.5)",
+        "Reason for Changed Score": "Variants in ABCA3 have been identified in patients with surfactant metabolism dysfunction. ABCA3 encodes the ATP-binding cassette phospholipid transporter, which is required for the normal organization and packaging of surfactant phospholipids into specialized secretory organelles, known as lamellar bodies, critical for pulmonary surfactant function. Genes encoding other surfactant proteins, including SFTPB and SFTPC have a definitive relationship with surfactant metabolism dysfunction. Therefore, the function of ABCA3 is shared with other known genes in the disease of interest."
+      }
+    },
+    {
+      "category": "experimental:Expression A",
+      "pmid": "23715323",
+      "label": "ABCA3 Expression",
+      "points": 1.0,
+      "fields": {
+        "Label": "ABCA3 Expression",
+        "Experimental Category": "Expression A",
+        "Reference": "GTEx Consortium, 2013, PMID: 23715323",
+        "Explanation": "GTEx data shows high expression in lung tissue.",
+        "Score Status": "Score",
+        "Points (default points)": "1 (0.5)",
+        "Reason for Changed Score": "Expression is highest in lung tissue. This is also seen in immunoblot of mice tissues where expression was highest in the lung (PMID: 17142808)"
+      }
+    },
+    {
+      "category": "experimental:Functional Alteration Non-patient cells",
+      "pmid": "32196812",
+      "label": "ABCA3 Functional Alteration",
+      "points": 0.5,
+      "fields": {
+        "Label": "ABCA3 Functional Alteration",
+        "Experimental Category": "Functional Alteration Non-patient cells",
+        "Reference": "Hu JY, et al., 2020, PMID: 32196812",
+        "Explanation": "Three ABCA3 variants (p.Asn140His, p.Ser1262Gly, p.Val1399Met) were processed and trafficked normally and demonstrated well-organized lamellar body-like vesicles, but had reduced ATPase activity consistent with type II mutants. p.Phe1203del was processed normally, had reduced ATPase activity, and well-organized lamellar body-like vesicles, but quantitatively co-localized with both endoplasmic reticulum and lysosomal markers, an intermediate phenotype suggesting disruption of both intracellular trafficking and phospholipid transport. All ABCA3 mutants demonstrated mean vesicle diameter smaller than WT-ABCA3.",
+        "Score Status": "Score",
+        "Points (default points)": "0.5 (0.5)",
+        "Reason for Changed Score": "Hu et al. transduced A549 cell constructs with ABCA3 p.Asn140His, p.Ser1262Gly, p.Val1399Met, and p.Phe1203del variants. These variants showed disrupted intracellular trafficking (type I mutant) or impaired ATPase-mediated phospholipid transport into the lamellar bodies (type II mutant). Proper transport of phospholipids across lamellar body membranes in pulmonary alveolar type II cells is required for surfactant assembly. Surfactant dysfunction is a known cause of ILD and respiratory distress. The changes in intracellular trafficking and ATPase-mediated phospholipid transport in mutant ABCA3 in cultured non-patient cells is experimental evidence to support the disease mechanism."
+      }
+    },
+    {
+      "category": "experimental:Model Systems Cell culture model",
+      "pmid": "32692933",
+      "label": "ABCA3 Cell Model",
+      "points": 1.0,
+      "fields": {
+        "Label": "ABCA3 Cell Model",
+        "Experimental Category": "Model Systems Cell culture model",
+        "Reference": "Wambach JA, et al., 2020, PMID: 32692933",
+        "Explanation": "Ultrastructural examination of lung tissue in humans with ABCA4 variants has shown markedly abnormal lamellar bodies (PMID: 15044640). A549 cells expressing ABCA3 variants had abnormal-appearing lamellar body–like vesicles with significantly smaller vesicle diameters (P < 0.001) compared to WT.",
+        "Score Status": "Score",
+        "Points (default points)": "1 (1)",
+        "Reason for Changed Score": "ABCA3 is expressed in alveolar type II cells, and the protein is localized to lamellar bodies. Surfactant is produced by AT2 cells, which are stored lamellar bodies. Thus, small, abnormal or absent lamellar bodies supports a role in surfactant dysfunction."
+      }
+    }
+  ],
   "raw": {
     "symbol": "ABCA3",
     "hgnc_id": "HGNC:33",
@@ -34,6 +363,511 @@
     "animal_model_only": 0,
     "report_id": "f3e2d402-69a2-496f-af67-ba3aae132eab",
     "released": "09/17/2024",
-    "date": "2024-09-17T16:00:00.000Z"
+    "date": "2024-09-17T16:00:00.000Z",
+    "structured_tables": [
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "",
+            "Gene-Disease Validity Details"
+          ]
+        ]
+      },
+      {
+        "label": "other",
+        "headers": [],
+        "rows": [
+          [
+            "Evidence Summary:",
+            "ABCA3 was first reported in relation to autosomal recessive interstitial lung disease due to ABCA3 dysfunction in 2004 (Shulenin et al., PMID: 15044640). ABCA3 encodes the ATP-binding cassette protein A3 which is primarily expressed in the alveolar type 2 cells of the lung and functions as a phospholipid transporter to move phospholipids into the lamellar body. Individuals with variants in ABCA3 are often reported to have surfactant deficiency, respiratory distress, and failure in the neonatal period or in infancy, but variants have also been found in older children and adults with isolated chronic interstitial lung disease (PMID: 19220077). Of note, ABCA3 has also been seen in monoallelic cases of ILD where another variant was also present (SFTPC p.I73T), but ABCA3 was described as a modifier gene in those cases and they were not included in this curation (PMIDs: 17597647, 20371530). Fourteen variants (10 missense, 2 nonsense, 1 frameshift, 1 canonical splice site) that have been reported in 10 probands in 2 publications (PMIDs: 15044640, 32238781) are included in this curation. c.875A>T (p.Glu292Val) has been identified as a common variant seen in numerous patients with varying phenotypes (PMID: 32238781). More evidence is available in the literature, but the maximum score for genetic evidence has been reached. The mechanism of pathogenicity is reported to be loss of function. This gene-disease relationship is also supported by the biochemical function being shared with other known genes (SFTPB and SFTPC) in the disease of interest (PMID: 19220077), expression data showing high expression in lung tissue (PMID: 23715323), functional alteration assays modeling the disrupted intracellular trafficking and impaired ATPase-mediated phospholipid transport into the lamellar bodies of ABCA3 variants in A549 cells (PMID: 32196812) mouse models that exhibit respiratory failure, neonatal death, and abnormal lamellar bodies similar to the human phenotype (PMIDs: 17142808, 17577581, 17267394), and cell culture models displaying abnormal-appearing lamellar body–like vesicles with significantly smaller vesicle diameters (P < 0.001) compared to WT (PMID: 32692933). In summary, there is definitive evidence supporting the relationship between ABCA3 and autosomal recessive interstitial lung disease due to ABCA3 dysfunction. This has been repeatedly demonstrated in both the research and clinical diagnostic settings and has been upheld over time. This classification was approved by the ClinGen Interstitial Lung Disease GCEP on September 17, 2024 (SOP Version 10). Gene Clinical Validity Standard Operating Procedures (SOP) - SOP10"
+          ]
+        ]
+      },
+      {
+        "label": "genetic_summary",
+        "headers": [],
+        "rows": [
+          [
+            "Genetic Evidence",
+            "Case-Level Data",
+            "Evidence Type",
+            "Case Information Type",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Default (per variant)",
+            "Range (per variant)",
+            "Variant Count",
+            "Proband Count",
+            "Total (Max)",
+            "Counted"
+          ],
+          [
+            "Variant Evidence",
+            "Autosomal Dominant or X-linked Disorder",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Autosomal Recessive Disease",
+            "Predicted or proven null variant",
+            "1.5",
+            "0-3",
+            "7",
+            "10",
+            "13.9 (12)",
+            "12"
+          ],
+          [
+            "Other variant type",
+            "0.1",
+            "0-1.5",
+            "13"
+          ],
+          [
+            "Segregation Evidence",
+            "",
+            "Range",
+            "Summed LOD",
+            "Family Count",
+            "",
+            ""
+          ],
+          [
+            "Candidate gene sequencing",
+            "0-3",
+            "",
+            ""
+          ],
+          [
+            "Exome/genome or all genes sequenced in linkage region",
+            "",
+            ""
+          ],
+          [
+            "Total Summed LOD Score",
+            "",
+            ""
+          ],
+          [
+            "Case-Control Data",
+            "Case-Control Study Type",
+            "Case-Control Quality Criteria",
+            "Guidelines",
+            "Points"
+          ],
+          [
+            "Points/Study",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Single Variant Analysis",
+            "1. Variant Detection Methodology 2. Power 3. Bias and confounding 4. Statistical Significance",
+            "0-6",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Aggregate Variant Analysis",
+            "0-6",
+            "",
+            ""
+          ],
+          [
+            "Total Genetic Evidence Points (Maximum 12)",
+            "12"
+          ],
+          [
+            "Experimental Evidence",
+            "Evidence Category",
+            "Evidence Type",
+            "Guidelines",
+            "",
+            "Points"
+          ],
+          [
+            "Default",
+            "Range",
+            "Max",
+            "Count",
+            "Total",
+            "Counted"
+          ],
+          [
+            "Function",
+            "Biochemical Function",
+            "0.5",
+            "0 - 2",
+            "2",
+            "1",
+            "0.5",
+            "1.5"
+          ],
+          [
+            "Protein Interaction",
+            "0.5",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Expression",
+            "0.5",
+            "0 - 2",
+            "1",
+            "1"
+          ],
+          [
+            "Functional Alteration",
+            "Patient cells",
+            "1",
+            "0 - 2",
+            "2",
+            "",
+            "",
+            "0.5"
+          ],
+          [
+            "Non-patient cells",
+            "0.5",
+            "0 - 1",
+            "1",
+            "0.5"
+          ],
+          [
+            "Models",
+            "Non-human model organism",
+            "2",
+            "0 - 4",
+            "4",
+            "1",
+            "3",
+            "4"
+          ],
+          [
+            "Cell culture model",
+            "1",
+            "0 - 2",
+            "1",
+            "1"
+          ],
+          [
+            "Rescue",
+            "Rescue in human",
+            "2",
+            "0 - 4",
+            "",
+            ""
+          ],
+          [
+            "Rescue in non-human model organism",
+            "2",
+            "0 - 4",
+            "",
+            ""
+          ],
+          [
+            "Rescue in cell culture model",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Rescue in patient cells",
+            "1",
+            "0 - 2",
+            "",
+            ""
+          ],
+          [
+            "Total Experimental Evidence Points (Maximum 6)",
+            "6"
+          ]
+        ]
+      },
+      {
+        "label": "case_level_variant",
+        "headers": [
+          "ProbandLabel",
+          "VariantType",
+          "Variant",
+          "Reference(PMID)",
+          "ScoreStatus",
+          "ProbandPoints(defaultpoints)",
+          "ProbandCountedPoints",
+          "Explanation",
+          "ProbandSex",
+          "ProbandAge",
+          "ProbandEthnicity",
+          "ProbandPhenotypes",
+          "ProbandPreviousTesting",
+          "ProbandMethodsofDetection",
+          "FunctionalData(Explanation)",
+          "De Novo(paternity/maternityconfirmed)"
+        ],
+        "rows": [
+          [
+            "Shulenin Patient 5",
+            "Other variant type Predicted or proven null",
+            "NM_001089.3(ABCA3):c.4739T>C (p.Leu1580Pro) ClinGen Allele Registry: CA394305223 NM_001089.3(ABCA3):c.4551dup (p.Gly1518TrpfsTer2) ClinGen Allele Registry: CA2695202128",
+            "Shulenin S, et al., 2004, PMID: 15044640 Shulenin S, et al., 2004, PMID: 15044640",
+            "Score Score",
+            "0.5 (0.5) 2 (2)",
+            "2.5",
+            "Absent from gnomAD v4.0.0 This frameshift variant, Gly1518TrpfsTer2, occurs in exon 30/33. Absent from gnomAD v4.0.0",
+            "Female",
+            "Age of Death: 1 Months",
+            "",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "Yes (Transient expression in HEK293 cells showed that L1580P mutant proteins were localized to intracellular vesicle membrane accompanied by processing of oligosaccharide from high mannose type to complex type as found in wild-type ABCA3 protein. However, vanadate-induced nucleotide trapping analysis revealed ATP hydrolysis activity to be significantly decreased along with moderate decrease in ATP binding in L1580P mutant ABCA3 proteins compared with wild type (PMID: 16959783)) Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. 4552insT remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+            "Unknown Unknown"
+          ],
+          [
+            "Shulenin Patient 9",
+            "Other variant type",
+            "NM_001089.3(ABCA3):c.4658T>C (p.Leu1553Pro) ClinGen Allele Registry: CA119215",
+            "Shulenin S, et al., 2004, PMID: 15044640",
+            "Score",
+            "0.5 (1)",
+            "0.5",
+            "Absent in gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+            "Male",
+            "Age of Death: 1 Months",
+            "Not Hispanic or Latino",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: Clinical or radiographic findings (or both) that were consistent with surfactant deficiency. Abnormal lamellar bodies",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. Leu1553Pro remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+            "Unknown"
+          ],
+          [
+            "Shulenin Patient 1",
+            "Predicted or proven null",
+            "NM_001089.3(ABCA3):c.3426G>A (p.Trp1142Ter) ClinGen Allele Registry: CA119212",
+            "Shulenin S, et al., 2004, PMID: 15044640",
+            "Score",
+            "3 (4)",
+            "3",
+            "This nonsense variant, (W1142*), occurs in exon 23/33. MAF=0.000007195 with 3/416960 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+            "Female",
+            "Age of Death: Months",
+            "",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: Clinical or radiographic findings (or both) that were consistent with surfactant deficiency. Absence of normally formed lamellar bodies with numerous irregular electron dense bodies within the type II pneumocytes",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. W1142X was predominantly localized at the ER with impaired processing of oligosaccharide (PMID: 16959783))",
+            "Unknown"
+          ],
+          [
+            "Shulenin Patient 3",
+            "Other variant type",
+            "NM_001089.3(ABCA3):c.302T>C (p.Leu101Pro) ClinGen Allele Registry: CA119214",
+            "Shulenin S, et al., 2004, PMID: 15044640",
+            "Score",
+            "0.5 (1)",
+            "0.5",
+            "This missense variant, L101P, occurs in exon 5/33. Absent from gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+            "Male",
+            "Age of Death: 1 Months",
+            "",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. L101P was remained localized at the ER with impaired processing of oligosaccharide. Additionally, ATP binding and ATP hydrolysis activities as well as intracellular trafficking were impaired in the L101P mutant protein (PMID: 16959783))",
+            "Unknown"
+          ],
+          [
+            "Shulenin Patient 15",
+            "Predicted or proven null",
+            "NM_001089.3(ABCA3):c.4909+1G>A ClinGen Allele Registry: CA394304081",
+            "Shulenin S, et al., 2004, PMID: 15044640",
+            "Score",
+            "2 (3)",
+            "2",
+            "This splice site variant, c.4909+1G>A, occurs in exon 31/33. Absent from gnomAD v4.0.0. Down-scored for consanguinity in a homozygous case.",
+            "Female",
+            "Age of Death: 1 Months",
+            "Not Hispanic or Latino",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "No",
+            "Unknown"
+          ],
+          [
+            "Shulenin Patient 14",
+            "Predicted or proven null",
+            "NM_001089.3(ABCA3):c.316C>T (p.Arg106Ter) ClinGen Allele Registry: CA394351658",
+            "Shulenin S, et al., 2004, PMID: 15044640",
+            "Score",
+            "3 (3)",
+            "3",
+            "This nonsense variant occurs in exon 5/33. MAF=0.000002698 with 3/1111966 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0",
+            "Male",
+            "Age of Death: 1 Months",
+            "Not Hispanic or Latino",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Desquamative interstitial pneumonitis (HP:0005942) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "No",
+            "Unknown"
+          ],
+          [
+            "Shulenin Patient 7",
+            "Other variant type Other variant type",
+            "NM_001089.3(ABCA3):c.2945T>C (p.Leu982Pro) ClinGen Allele Registry: CA394323151 NM_001089.3(ABCA3):c.3661G>A (p.Gly1221Ser) ClinGen Allele Registry: CA394315284",
+            "Shulenin S, et al., 2004, PMID: 15044640 Shulenin S, et al., 2004, PMID: 15044640",
+            "Score Score",
+            "0.5 (0.5) 0.5 (0.5)",
+            "1",
+            "MAF=0.00001470 with 1/68028 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0 MAF=0.000002856 with 1/350084 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0",
+            "Male",
+            "Age of Death: 3 Months",
+            "",
+            "HPO terms(s): Abnormal lung morphology (HP:0002088) Family history (HP:0032316) Intraalveolar phospholipid accumulation (HP:0006517) Neonatal death (HP:0003811) Neonatal onset (HP:0003623) Respiratory failure (HP:0002878) Free text: clinical or radiographic findings (or both) that were consistent with surfactant deficiency",
+            "other causes of lung disease (alveolar capillary dysplasia, total anomalous pulmonary venous return, viral pneumonia, acinar dysplasia, pulmonary lymphangiectasia, and mucopolysaccharidosis type II), SP-B, and SP-C deficiency were ruled out",
+            "Description of genotyping method: Sequenced each of the coding exons and flanking splice sites of the ABCA3 gene. Polymorphisms identified in this study were used to assess the concordance of the six pairs of siblings for ABCA3 haplotypes",
+            "Yes (Intracellular localization and N-glycosylation were assessed in HEK293 cells that were transiently transfected with variants. Leu982Pro remained localized at the ER with impaired processing of oligosaccharide (PMID: 16959783)) Yes (Transient expression in HEK293 cells showed that Gly1221Ser mutant proteins were localized to intracellular vesicle membrane accompanied by processing of oligosaccharide from high mannose type to complex type as found in wild-type ABCA3 protein. However, vanadate-induced nucleotide trapping analysis revealed ATP hydrolysis activity to be significantly decreased in Gly1221Ser mutant ABCA3 proteins compared with wild type (PMID: 16959783))",
+            "Unknown Unknown"
+          ],
+          [
+            "Klay Patient 1",
+            "Other variant type Other variant type",
+            "NM_001089.3(ABCA3):c.838C>T (p.Arg280Cys) ClinGen Allele Registry: CA7841504 NM_001089.3(ABCA3):c.875A>T (p.Glu292Val) ClinGen Allele Registry: CA203885",
+            "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+            "Score Score",
+            "0.5 (0.5) 0.1 (0.5)",
+            "0.6",
+            "This missense variant, R280C, occurs in exon 8/33. MAF=0.0004168 with 25/59978 alleles in the Admixed American population and 0 homozygotes in gnomAD v4.0.0 This missense variant, E292V, occurs in exon 9/33. MAF=0.005788 with 6829/1179822 alleles in the European NF population and 20 homozygotes in gnomAD v4.0.0. Down-scored due to the number of homozygotes in gnomAD.",
+            "Female",
+            "Age of Onset: 19 Years",
+            "",
+            "HPO terms(s): Abnormal cellular composition of bronchoalveolar fluid (HP:0032974) Dyspnea (HP:0002094) Emphysema (HP:0002097) Exposure to birds (HP:0034981) Ground-glass opacification (HP:0025179) Free text: diffuse fibrosis with chronic inflammation, drug-induced ILD, forced vital capacity (FVC) was 88% and diffusing capacity of carbon monoxide (DLCO) 46%, 31% eosinophils were found in the bronchoalveolar lavage (BAL), mild AEC2 hyperplasia found on lung biopsy with accumulation of alveolar macrophages",
+            "",
+            "Description of genotyping method: n/a",
+            "Yes (Weichert et al. (2011) demonstrated that human alveolar epithelial A549 cells expressing the p.Arg280Cys variant partially impaired transport of the ABCA3 protein through the endoplasmic reticulum (ER) leading to retention in the ER compared to wild type. PMID: 21214890) Yes (Functional studies demonstrated that the p.Glu292Val variant exhibits correct cellular localization but moderately impaired transport function, and induces loss of epithelial cell differentiation in lung alveolar epithelia type II cells (Matsumura et al. 2008; Kaltenborn et al. 2011). PMIDs: 18676873, 22434821)",
+            "No No"
+          ],
+          [
+            "Klay Patient 3",
+            "Other variant type Other variant type",
+            "NM_001089.3(ABCA3):c.1675G>A (p.Gly559Arg) ClinGen Allele Registry: CA276830099 NM_001089.3(ABCA3):c.4745C>G (p.Thr1582Ser) ClinGen Allele Registry: CA7840019",
+            "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+            "Score Score",
+            "0.1 (0.1) 0.1 (0.1)",
+            "0.2",
+            "This missense variant, G559R, occurs in exon 14/33. MAF=0.000005932 with 7/1180002 alleles in the European NF population and 0 homozygotes in gnomAD v4.0.0 This missense variant, G559R, occurs in exon 31/33. MAF=0.0001208 with 11/91086 alleles in the South Asian population and 0 homozygotes in gnomAD v4.0.0",
+            "Male",
+            "Age of Onset: 77 Years",
+            "",
+            "HPO terms(s): Chronic pulmonary obstruction (HP:0006510) Crackles (HP:0030830) Exposure history (HP:4000110) Fibrotic non-specific interstitial pneumonia (HP:0033585) Nodular pattern on pulmonary HRCT (HP:0025392) Organizing pneumonia (HP:0033670) Usual interstitial pneumonia (HP:0031950) Free text: history of smoking (20-pk years), FVC of 87% and DLCO of 63%, possible UIP pattern, fibrosis is slowly progressive under azathioprine",
+            "",
+            "Description of genotyping method: n/a",
+            "No No",
+            "No No"
+          ],
+          [
+            "Klay Patient 2",
+            "Other variant type Other variant type",
+            "NM_001089.3(ABCA3):c.875A>T (p.Glu292Val) ClinGen Allele Registry: CA203885 NM_001089.3(ABCA3):c.4451G>C (p.Arg1484Pro) ClinGen Allele Registry: CA394307217",
+            "Klay D, et al., 2020, PMID: 32238781 Klay D, et al., 2020, PMID: 32238781",
+            "Score Score",
+            "0.5 (0.5) 0.1 (0.1)",
+            "0.6",
+            "This missense variant, E292V, occurs in exon 9/33. MAF=0.005788 with 6829/1179822 alleles in the European NF population and 20 homozygotes in gnomAD v4.0.0 This missense variant, R1481P, occurs in exon 29/33. Absent in gnomAD v4.0.0",
+            "Female",
+            "Age of Onset: 61 Years",
+            "",
+            "HPO terms(s): Acute infectious pneumonia (HP:0011949) Bronchiolitis obliterans (HP:0011946) Cystic pattern on pulmonary HRCT (HP:0025394) Dyspnea (HP:0002094) Fever (HP:0001945) Ground-glass opacification (HP:0025179) Organizing pneumonia (HP:0033670) Pulmonary fibrosis (HP:0002206) Usual interstitial pneumonia (HP:0031950) Free text: influenza type A and coronavirus-related pneumonia worsened dyspnea, FVC of 49% and a DLCO of 38%",
+            "",
+            "Description of genotyping method: n/a",
+            "Yes (Functional studies demonstrated that the p.Glu292Val variant exhibits correct cellular localization but moderately impaired transport function, and induces loss of epithelial cell differentiation in lung alveolar epithelia type II cells (Matsumura et al. 2008; Kaltenborn et al. 2011). PMIDs: 18676873, 22434821) No",
+            "No No"
+          ]
+        ]
+      },
+      {
+        "label": "experimental",
+        "headers": [
+          "Label",
+          "Experimental Category",
+          "Reference",
+          "Explanation",
+          "Score Status",
+          "Points (default points)",
+          "Reason for Changed Score"
+        ],
+        "rows": [
+          [
+            "ABCA3 Null Mice",
+            "Model Systems Non-human model organism",
+            "Fitzgerald ML, et al., 2007, PMID: 17142808",
+            "KO mice exhibit respiratory failure, neonatal death, and abnormal lamellar bodies similar to the human phenotype",
+            "Score",
+            "3 (2)",
+            "Independent studies produced similar results for mouse models that recapitulate the human disease state showing respiratory failure, neonatal death, and abnormal lamellar bodies (PMIDs: 17577581, 17267394)"
+          ],
+          [
+            "Surfactant Dysfunction Genes",
+            "Biochemical Function A",
+            "Wert SE, et al., 2009, PMID: 19220077",
+            "SFTPB and SFTPC have both been curated for surfactant metabolism dysfunction and found to have definitive classifications.",
+            "Score",
+            "0.5 (0.5)",
+            "Variants in ABCA3 have been identified in patients with surfactant metabolism dysfunction. ABCA3 encodes the ATP-binding cassette phospholipid transporter, which is required for the normal organization and packaging of surfactant phospholipids into specialized secretory organelles, known as lamellar bodies, critical for pulmonary surfactant function. Genes encoding other surfactant proteins, including SFTPB and SFTPC have a definitive relationship with surfactant metabolism dysfunction. Therefore, the function of ABCA3 is shared with other known genes in the disease of interest."
+          ],
+          [
+            "ABCA3 Expression",
+            "Expression A",
+            "GTEx Consortium, 2013, PMID: 23715323",
+            "GTEx data shows high expression in lung tissue.",
+            "Score",
+            "1 (0.5)",
+            "Expression is highest in lung tissue. This is also seen in immunoblot of mice tissues where expression was highest in the lung (PMID: 17142808)"
+          ],
+          [
+            "ABCA3 Functional Alteration",
+            "Functional Alteration Non-patient cells",
+            "Hu JY, et al., 2020, PMID: 32196812",
+            "Three ABCA3 variants (p.Asn140His, p.Ser1262Gly, p.Val1399Met) were processed and trafficked normally and demonstrated well-organized lamellar body-like vesicles, but had reduced ATPase activity consistent with type II mutants. p.Phe1203del was processed normally, had reduced ATPase activity, and well-organized lamellar body-like vesicles, but quantitatively co-localized with both endoplasmic reticulum and lysosomal markers, an intermediate phenotype suggesting disruption of both intracellular trafficking and phospholipid transport. All ABCA3 mutants demonstrated mean vesicle diameter smaller than WT-ABCA3.",
+            "Score",
+            "0.5 (0.5)",
+            "Hu et al. transduced A549 cell constructs with ABCA3 p.Asn140His, p.Ser1262Gly, p.Val1399Met, and p.Phe1203del variants. These variants showed disrupted intracellular trafficking (type I mutant) or impaired ATPase-mediated phospholipid transport into the lamellar bodies (type II mutant). Proper transport of phospholipids across lamellar body membranes in pulmonary alveolar type II cells is required for surfactant assembly. Surfactant dysfunction is a known cause of ILD and respiratory distress. The changes in intracellular trafficking and ATPase-mediated phospholipid transport in mutant ABCA3 in cultured non-patient cells is experimental evidence to support the disease mechanism."
+          ],
+          [
+            "ABCA3 Cell Model",
+            "Model Systems Cell culture model",
+            "Wambach JA, et al., 2020, PMID: 32692933",
+            "Ultrastructural examination of lung tissue in humans with ABCA4 variants has shown markedly abnormal lamellar bodies (PMID: 15044640). A549 cells expressing ABCA3 variants had abnormal-appearing lamellar body–like vesicles with significantly smaller vesicle diameters (P < 0.001) compared to WT.",
+            "Score",
+            "1 (1)",
+            "ABCA3 is expressed in alveolar type II cells, and the protein is localized to lamellar bodies. Surfactant is produced by AT2 cells, which are stored lamellar bodies. Thus, small, abnormal or absent lamellar bodies supports a role in surfactant dysfunction."
+          ]
+        ]
+      }
+    ]
   }
 }

@@ -106,11 +106,21 @@ def scrape(
     detail: Annotated[
         bool, typer.Option(help="Also fetch expand detail (evidence summary).")
     ] = True,
+    playwright: Annotated[
+        bool,
+        typer.Option(
+            help="Render detail pages to extract structured scoring tables (needs browser)."
+        ),
+    ] = False,
 ) -> None:
-    """Scrape example gene-validity curations from ClinGen."""
+    """Scrape example gene-validity curations from ClinGen.
+
+    With --playwright, also extracts the per-curation structured scoring tables
+    (variant/segregation/experimental evidence + totals) from the rendered page.
+    """
     from clingen_sop_extract.scraping.harvest import harvest_curations
 
-    n = harvest_curations(sop=sop, limit=limit, with_detail=detail)
+    n = harvest_curations(sop=sop, limit=limit, with_detail=detail, use_playwright=playwright)
     typer.echo(f"Saved {n} curations to {get_settings().curations_dir()}")
 
 
