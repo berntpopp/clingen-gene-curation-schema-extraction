@@ -137,9 +137,7 @@ module = [
     "anthropic.*",
     "mcp.*",
     "fastmcp.*",
-    "sentence_transformers.*",
     "playwright.*",
-    "docling.*",
     "structlog.*",
 ]
 ignore_missing_imports = true

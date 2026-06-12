@@ -1,0 +1,629 @@
+{
+  "name": "ClinGen Gene-Disease Validity SOP v12",
+  "version": "v12",
+  "based_on": "clingen_gene_disease_validity_sop",
+  "source": {
+    "sop_version": "v12",
+    "title": "ClinGen Gene-Disease Validity Curation Process SOP, Version 12",
+    "sha256": "b2325d3295659cab3af2de3ad091dc52ecc79b28f39bc3a506113dfc37a9f00c",
+    "released": "2026-02"
+  },
+  "scoring_configuration": {
+    "engine": "clingen_sop_v12",
+    "version": "1.0",
+    "parameters": {
+      "max_genetic_score": 12.0,
+      "max_experimental_score": 6.0,
+      "max_total_score": 18.0,
+      "max_per_proband": 3.0,
+      "max_segregation": 3.0,
+      "max_case_control": 12.0,
+      "scoring_increments": [
+        0.0,
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ]
+    },
+    "evidence_categories": [
+      {
+        "id": "genetic",
+        "name": "genetic",
+        "label": "Genetic Evidence",
+        "max_score": 12.0,
+        "subcategories": [
+          {
+            "id": "genetic.case_level",
+            "name": "case_level",
+            "label": "Case-Level Data",
+            "max_score": 12.0,
+            "subcategories": [
+              {
+                "id": "genetic.case_level.variant.null",
+                "name": "null",
+                "label": "Predicted or proven null variant",
+                "default_points": 1.5,
+                "range": [
+                  0.0,
+                  3.0
+                ],
+                "applies_to_moi": [
+                  "AD",
+                  "XL",
+                  "AR"
+                ],
+                "modifiers": [
+                  {
+                    "id": "functional_data",
+                    "label": "Supportive functional data",
+                    "kind": "upgrade",
+                    "points": 0.5,
+                    "range": null,
+                    "condition": "Variant has supportive functional information."
+                  },
+                  {
+                    "id": "de_novo",
+                    "label": "De novo occurrence",
+                    "kind": "upgrade",
+                    "points": 0.5,
+                    "range": null,
+                    "condition": "Variant is de novo (paternity/maternity ideally confirmed)."
+                  }
+                ]
+              },
+              {
+                "id": "genetic.case_level.variant.other",
+                "name": "other",
+                "label": "Other variant type",
+                "default_points": 0.1,
+                "range": [
+                  0.0,
+                  1.5
+                ],
+                "applies_to_moi": [
+                  "AD",
+                  "XL",
+                  "AR"
+                ],
+                "modifiers": [
+                  {
+                    "id": "functional_data",
+                    "label": "Supportive functional data",
+                    "kind": "upgrade",
+                    "points": 0.4,
+                    "range": null,
+                    "condition": "Variant has supportive functional information."
+                  },
+                  {
+                    "id": "de_novo",
+                    "label": "De novo occurrence",
+                    "kind": "upgrade",
+                    "points": 0.4,
+                    "range": null,
+                    "condition": "Variant is de novo (paternity/maternity ideally confirmed)."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "genetic.segregation",
+            "name": "segregation",
+            "label": "Segregation Evidence",
+            "max_score": 3.0,
+            "range": [
+              0.0,
+              3.0
+            ],
+            "subcategories": [
+              {
+                "id": "genetic.segregation.lod_2_2_99.candidate",
+                "name": "candidate",
+                "label": "LOD 2-2.99, candidate gene",
+                "default_points": 0.5,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "genetic.segregation.lod_2_2_99.exome",
+                "name": "exome",
+                "label": "LOD 2-2.99, exome/genome/linkage",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "genetic.segregation.lod_3_4_99.candidate",
+                "name": "candidate",
+                "label": "LOD 3-4.99, candidate gene",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "genetic.segregation.lod_3_4_99.exome",
+                "name": "exome",
+                "label": "LOD 3-4.99, exome/genome/linkage",
+                "default_points": 2.0,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "genetic.segregation.lod_ge5.candidate",
+                "name": "candidate",
+                "label": "LOD >=5, candidate gene",
+                "default_points": 1.5,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              },
+              {
+                "id": "genetic.segregation.lod_ge5.exome",
+                "name": "exome",
+                "label": "LOD >=5, exome/genome/linkage",
+                "default_points": 3.0,
+                "range": [
+                  0.0,
+                  3.0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "genetic.case_control",
+            "name": "case_control",
+            "label": "Case-Control Data",
+            "max_score": 12.0,
+            "subcategories": [
+              {
+                "id": "genetic.case_control.single_variant",
+                "name": "single_variant",
+                "label": "Single Variant Analysis",
+                "range": [
+                  0.0,
+                  6.0
+                ]
+              },
+              {
+                "id": "genetic.case_control.aggregate",
+                "name": "aggregate",
+                "label": "Aggregate Variant Analysis",
+                "range": [
+                  0.0,
+                  6.0
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experimental",
+        "name": "experimental",
+        "label": "Experimental Evidence",
+        "max_score": 6.0,
+        "subcategories": [
+          {
+            "id": "experimental.function",
+            "name": "function",
+            "label": "Function",
+            "max_score": 2.0,
+            "subcategories": [
+              {
+                "id": "experimental.function.biochemical",
+                "name": "biochemical",
+                "label": "Biochemical Function",
+                "default_points": 0.5,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              },
+              {
+                "id": "experimental.function.protein_interaction",
+                "name": "protein_interaction",
+                "label": "Protein Interaction",
+                "default_points": 0.5,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              },
+              {
+                "id": "experimental.function.expression",
+                "name": "expression",
+                "label": "Expression",
+                "default_points": 0.5,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experimental.functional_alteration",
+            "name": "functional_alteration",
+            "label": "Functional Alteration",
+            "max_score": 2.0,
+            "subcategories": [
+              {
+                "id": "experimental.functional_alteration.patient_cells",
+                "name": "patient_cells",
+                "label": "Patient cells",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              },
+              {
+                "id": "experimental.functional_alteration.non_patient_cells",
+                "name": "non_patient_cells",
+                "label": "Non-patient cells",
+                "default_points": 0.5,
+                "range": [
+                  0.0,
+                  1.0
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experimental.models_rescue",
+            "name": "models_rescue",
+            "label": "Models & Rescue",
+            "max_score": 4.0,
+            "subcategories": [
+              {
+                "id": "experimental.models.nonhuman_organism",
+                "name": "nonhuman_organism",
+                "label": "Non-human model organism",
+                "default_points": 2.0,
+                "range": [
+                  0.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "experimental.models.cell_culture",
+                "name": "cell_culture",
+                "label": "Cell culture model",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              },
+              {
+                "id": "experimental.rescue.human",
+                "name": "human",
+                "label": "Rescue in human",
+                "default_points": 2.0,
+                "range": [
+                  0.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "experimental.rescue.nonhuman_organism",
+                "name": "nonhuman_organism",
+                "label": "Rescue in non-human model organism",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  4.0
+                ]
+              },
+              {
+                "id": "experimental.rescue.cell_culture",
+                "name": "cell_culture",
+                "label": "Rescue in cell culture model",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              },
+              {
+                "id": "experimental.rescue.patient_cells",
+                "name": "patient_cells",
+                "label": "Rescue in patient cells",
+                "default_points": 1.0,
+                "range": [
+                  0.0,
+                  2.0
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "verdicts": {
+      "Definitive": {
+        "id": "definitive",
+        "is_supportive": true,
+        "description": "Role of the gene in disease repeatedly demonstrated in research and clinical settings and upheld over time; no convincing contradictory evidence.",
+        "conditions": [
+          {
+            "score_range": [
+              12.0,
+              18.0
+            ]
+          },
+          {
+            "criterion": "Replicated over time: in general >=2 independent scored publications documenting human genetic evidence over >=3 years."
+          }
+        ]
+      },
+      "Strong": {
+        "id": "strong",
+        "is_supportive": true,
+        "description": "Gene-disease role independently demonstrated with considerable genetic evidence; >=12 points but without replication over time.",
+        "conditions": [
+          {
+            "score_range": [
+              12.0,
+              18.0
+            ]
+          },
+          {
+            "criterion": "Typically >=12 points but no replication over time; experts may also choose Strong over Moderate/Definitive with documented rationale."
+          }
+        ]
+      },
+      "Moderate": {
+        "id": "moderate",
+        "is_supportive": true,
+        "description": "Moderate evidence supporting a causal role; no convincing contradictory evidence.",
+        "conditions": [
+          {
+            "score_range": [
+              7.0,
+              11.0
+            ]
+          }
+        ]
+      },
+      "Limited": {
+        "id": "limited",
+        "is_supportive": true,
+        "description": "Gene-disease relationship plausible but evidence insufficient to score as Moderate.",
+        "conditions": [
+          {
+            "score_range": [
+              0.1,
+              6.0
+            ]
+          }
+        ]
+      },
+      "No Known Disease Relationship": {
+        "id": "no_known_disease_relationship",
+        "is_supportive": false,
+        "description": "No causal role in the monogenic disease of interest reported in the literature or public databases (default classification).",
+        "conditions": [
+          {
+            "criterion": "An 'animal model only' tag applies when only an animal model exists."
+          }
+        ]
+      },
+      "Disputed": {
+        "id": "disputed",
+        "is_supportive": false,
+        "description": "Asserted relationship whose initial evidence is not compelling today and/or conflicting evidence has arisen.",
+        "conditions": [
+          {
+            "criterion": "E.g. all cases scored 0 (or genetic sum < 1) after GCEP review; initial variants now too frequent in population."
+          }
+        ]
+      },
+      "Refuted": {
+        "id": "refuted",
+        "is_supportive": false,
+        "description": "Evidence refuting the initial reported role has been reported and significantly outweighs supporting evidence.",
+        "conditions": []
+      }
+    },
+    "global_modifiers": [
+      {
+        "id": "contradictory_evidence",
+        "label": "Contradictory evidence",
+        "kind": "downgrade",
+        "condition": "Contradictory evidence may reduce the classification (Disputed/Refuted) per GCEP review."
+      }
+    ]
+  },
+  "field_definitions": {
+    "categories": [
+      {
+        "id": "genetic.case_level.variant.null",
+        "name": "null",
+        "label": "Predicted or proven null variant",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.case_level.variant.other",
+        "name": "other",
+        "label": "Other variant type",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation",
+        "name": "segregation",
+        "label": "Segregation Evidence",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_2_2_99.candidate",
+        "name": "candidate",
+        "label": "LOD 2-2.99, candidate gene",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_2_2_99.exome",
+        "name": "exome",
+        "label": "LOD 2-2.99, exome/genome/linkage",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_3_4_99.candidate",
+        "name": "candidate",
+        "label": "LOD 3-4.99, candidate gene",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_3_4_99.exome",
+        "name": "exome",
+        "label": "LOD 3-4.99, exome/genome/linkage",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_ge5.candidate",
+        "name": "candidate",
+        "label": "LOD >=5, candidate gene",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.segregation.lod_ge5.exome",
+        "name": "exome",
+        "label": "LOD >=5, exome/genome/linkage",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.case_control.single_variant",
+        "name": "single_variant",
+        "label": "Single Variant Analysis",
+        "type": "evidence_group"
+      },
+      {
+        "id": "genetic.case_control.aggregate",
+        "name": "aggregate",
+        "label": "Aggregate Variant Analysis",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.function.biochemical",
+        "name": "biochemical",
+        "label": "Biochemical Function",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.function.protein_interaction",
+        "name": "protein_interaction",
+        "label": "Protein Interaction",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.function.expression",
+        "name": "expression",
+        "label": "Expression",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.functional_alteration.patient_cells",
+        "name": "patient_cells",
+        "label": "Patient cells",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.functional_alteration.non_patient_cells",
+        "name": "non_patient_cells",
+        "label": "Non-patient cells",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.models.nonhuman_organism",
+        "name": "nonhuman_organism",
+        "label": "Non-human model organism",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.models.cell_culture",
+        "name": "cell_culture",
+        "label": "Cell culture model",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.rescue.human",
+        "name": "human",
+        "label": "Rescue in human",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.rescue.nonhuman_organism",
+        "name": "nonhuman_organism",
+        "label": "Rescue in non-human model organism",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.rescue.cell_culture",
+        "name": "cell_culture",
+        "label": "Rescue in cell culture model",
+        "type": "evidence_group"
+      },
+      {
+        "id": "experimental.rescue.patient_cells",
+        "name": "patient_cells",
+        "label": "Rescue in patient cells",
+        "type": "evidence_group"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Proband",
+        "definition": "An affected individual through whom a family/case is ascertained."
+      },
+      {
+        "term": "Predicted or proven null variant",
+        "definition": "A variant expected/shown to abolish gene function (e.g. nonsense, frameshift, canonical splice)."
+      },
+      {
+        "term": "De novo",
+        "definition": "A variant present in the proband but not inherited from either parent (ideally with confirmed parentage)."
+      },
+      {
+        "term": "Segregation / LOD score",
+        "definition": "Co-inheritance of a variant with disease across a family; quantified by a log-of-odds (LOD) score."
+      },
+      {
+        "term": "Mode of inheritance (MOI)",
+        "definition": "The inheritance pattern curated for the gene-disease relationship (AD, AR, XL, SD, ...)."
+      },
+      {
+        "term": "Lumping and splitting",
+        "definition": "ClinGen guidance for defining the disease entity to curate (Thaxton et al., 2022; PMID 35754516)."
+      },
+      {
+        "term": "GCEP",
+        "definition": "Gene Curation Expert Panel \u2014 the expert group that reviews and approves curations."
+      },
+      {
+        "term": "GCI",
+        "definition": "Gene Curation Interface \u2014 ClinGen's tool for entering and tallying curation evidence."
+      }
+    ]
+  },
+  "ui_configuration": {
+    "tabs": [
+      "Summary",
+      "Genetic Evidence",
+      "Experimental Evidence",
+      "Contradictory Evidence"
+    ]
+  },
+  "schema_hash": "191899117ced195a28c4a0cd5611efcc399c99e438800a117c4c896d8b27b50c"
+}

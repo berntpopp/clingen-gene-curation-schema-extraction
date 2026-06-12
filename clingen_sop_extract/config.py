@@ -36,9 +36,17 @@ class Settings(BaseSettings):
 
     # --- LLM rule extraction ---
     llm_provider: str = Field(default="anthropic", description="anthropic (vision-capable).")
-    llm_model: str = Field(default="claude-fable-5", description="Default extraction model.")
-    llm_max_tokens: int = Field(default=16000)
-    anthropic_api_key: str | None = Field(default=None)
+    llm_model: str = Field(
+        default="claude-opus-4-8",
+        description="Vision-capable extraction model. Override with CLINGEN_SOP_LLM_MODEL.",
+    )
+    llm_max_tokens: int = Field(default=32000)
+    llm_effort: str = Field(
+        default="high", description="output_config effort: low|medium|high|max."
+    )
+    anthropic_api_key: str | None = Field(
+        default=None, description="Falls back to ANTHROPIC_API_KEY."
+    )
 
     # --- ClinGen scraping ---
     clingen_base_url: str = Field(default="https://search.clinicalgenome.org")

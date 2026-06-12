@@ -1,0 +1,404 @@
+{
+  "$defs": {
+    "EvidenceRow": {
+      "description": "A single parsed row of evidence (kept loosely typed across SOP versions).",
+      "properties": {
+        "category": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Category"
+        },
+        "pmid": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Pmid"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Label"
+        },
+        "points": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Points"
+        },
+        "fields": {
+          "additionalProperties": true,
+          "title": "Fields",
+          "type": "object"
+        }
+      },
+      "title": "EvidenceRow",
+      "type": "object"
+    },
+    "ScoreBreakdown": {
+      "description": "Point tallies parsed from a curation's scoring matrix, when available.",
+      "properties": {
+        "genetic_total": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Genetic Total"
+        },
+        "experimental_total": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Experimental Total"
+        },
+        "total": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Total"
+        },
+        "case_level": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Case Level"
+        },
+        "segregation": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Segregation"
+        },
+        "case_control": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Case Control"
+        },
+        "function": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Function"
+        },
+        "functional_alteration": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Functional Alteration"
+        },
+        "models": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Models"
+        },
+        "rescue": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rescue"
+        },
+        "extra": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Extra",
+          "type": "object"
+        }
+      },
+      "title": "ScoreBreakdown",
+      "type": "object"
+    }
+  },
+  "description": "A gene-disease validity assertion record from ClinGen.",
+  "properties": {
+    "perm_id": {
+      "description": "Stable assertion id, e.g. 'CGGV:assertion_...'.",
+      "title": "Perm Id",
+      "type": "string"
+    },
+    "report_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Report Id"
+    },
+    "gene_symbol": {
+      "title": "Gene Symbol",
+      "type": "string"
+    },
+    "hgnc_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Hgnc Id"
+    },
+    "disease_name": {
+      "title": "Disease Name",
+      "type": "string"
+    },
+    "mondo": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Mondo"
+    },
+    "moi": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Mode of inheritance code (AD/AR/XL/SD/...).",
+      "title": "Moi"
+    },
+    "sop": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "SOP version label, e.g. 'SOP12'.",
+      "title": "Sop"
+    },
+    "classification": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Classification"
+    },
+    "expert_panel": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expert Panel"
+    },
+    "affiliate_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Affiliate Id"
+    },
+    "animal_model_only": {
+      "default": false,
+      "title": "Animal Model Only",
+      "type": "boolean"
+    },
+    "released": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Released"
+    },
+    "date": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Date"
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Url"
+    },
+    "evidence_summary": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Evidence Summary"
+    },
+    "scores": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ScoreBreakdown"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "genetic_evidence": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRow"
+      },
+      "title": "Genetic Evidence",
+      "type": "array"
+    },
+    "experimental_evidence": {
+      "items": {
+        "$ref": "#/$defs/EvidenceRow"
+      },
+      "title": "Experimental Evidence",
+      "type": "array"
+    },
+    "raw": {
+      "additionalProperties": true,
+      "description": "Original listing row, verbatim.",
+      "title": "Raw",
+      "type": "object"
+    }
+  },
+  "required": [
+    "perm_id",
+    "gene_symbol",
+    "disease_name"
+  ],
+  "title": "curation",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

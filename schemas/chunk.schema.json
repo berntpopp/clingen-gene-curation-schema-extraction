@@ -1,0 +1,116 @@
+{
+  "description": "A self-contained, citable unit of SOP content for retrieval.",
+  "properties": {
+    "id": {
+      "description": "Stable id, e.g. 'v12:genetic-evidence:0007'.",
+      "title": "Id",
+      "type": "string"
+    },
+    "sop_version": {
+      "title": "Sop Version",
+      "type": "string"
+    },
+    "kind": {
+      "default": "prose",
+      "title": "Kind",
+      "type": "string"
+    },
+    "title": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Nearest heading / section title.",
+      "title": "Title"
+    },
+    "text": {
+      "description": "The retrievable text (table->markdown, figure->caption+notes).",
+      "title": "Text",
+      "type": "string"
+    },
+    "section_path": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Section Path",
+      "type": "array"
+    },
+    "page_start": {
+      "title": "Page Start",
+      "type": "integer"
+    },
+    "page_end": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Page End"
+    },
+    "table_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Table Id"
+    },
+    "figure_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Figure Id"
+    },
+    "image_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Image Path"
+    },
+    "token_estimate": {
+      "default": 0,
+      "title": "Token Estimate",
+      "type": "integer"
+    },
+    "citation": {
+      "default": "",
+      "description": "Human-readable citation string.",
+      "title": "Citation",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "sop_version",
+    "text",
+    "page_start"
+  ],
+  "title": "chunk",
+  "type": "object",
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}
