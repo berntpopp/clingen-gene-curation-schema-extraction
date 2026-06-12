@@ -56,9 +56,16 @@ def test_build_kb_and_query(
         assert meta["sop_version"] == "v12"
         assert int(meta["curations"]) == 1
 
-        # FTS over SOP chunks
+        # FTS over SOP chunks; results carry annotation fields
         hits = kb.search("null variant points")
         assert hits and hits[0]["citation"].startswith("ClinGen Gene Curation SOP v12")
+        assert "rule_links" in hits[0] and "entities" in hits[0]
+
+        # Annotation surface exists and is wired
+        assert "rule_links" in meta and "entities" in meta
+        ann = kb.annotations(hits[0]["id"])
+        assert set(ann) == {"rule_links", "entities"}
+        assert isinstance(kb.text_for_rule("definitive"), list)
 
         # Structured classifications
         names = {c["name"] for c in kb.classifications()}

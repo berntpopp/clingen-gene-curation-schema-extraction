@@ -8,7 +8,7 @@ the MCP layer can answer precise scoring questions.
 
 from __future__ import annotations
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 
 DDL = """
 CREATE TABLE IF NOT EXISTS meta (
@@ -120,4 +120,23 @@ CREATE VIRTUAL TABLE IF NOT EXISTS curations_fts USING fts5(
     evidence_summary,
     tokenize = 'porter unicode61'
 );
+
+-- Annotation: cross-links from full-text chunks to the structured rules they
+-- discuss, and the biomedical identifiers each chunk mentions.
+CREATE TABLE IF NOT EXISTS chunk_rule_links (
+    chunk_id    TEXT NOT NULL,
+    target_type TEXT NOT NULL,   -- classification | category | glossary
+    target_id   TEXT NOT NULL,
+    method      TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_links_chunk ON chunk_rule_links(chunk_id);
+CREATE INDEX IF NOT EXISTS idx_links_target ON chunk_rule_links(target_type, target_id);
+
+CREATE TABLE IF NOT EXISTS chunk_entities (
+    chunk_id     TEXT NOT NULL,
+    entity_type  TEXT NOT NULL,  -- PMID | HPO | MONDO | OMIM | HGNC
+    entity_value TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_entities_chunk ON chunk_entities(chunk_id);
+CREATE INDEX IF NOT EXISTS idx_entities_value ON chunk_entities(entity_type, entity_value);
 """

@@ -80,6 +80,17 @@ def get_definitions(query: str | None = None, limit: int = 20) -> list[dict[str,
 
 
 @mcp.tool
+def get_sop_text_for_rule(rule_id: str, limit: int = 10) -> list[dict[str, Any]]:
+    """Return SOP passages annotated as discussing a rule/classification id.
+
+    Reverse of the annotation that links full text to rules — e.g. rule_id
+    "genetic.segregation" or "definitive" returns the prose explaining it, cited.
+    """
+    with _kb() as kb:
+        return kb.text_for_rule(rule_id, limit=limit)
+
+
+@mcp.tool
 def search_example_curations(
     query: str, sop: str | None = None, limit: int = 10
 ) -> list[dict[str, Any]]:

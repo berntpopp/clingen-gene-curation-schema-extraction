@@ -10,6 +10,7 @@ EXPECTED_TOOLS = {
     "get_classifications",
     "get_scoring_rule",
     "get_definitions",
+    "get_sop_text_for_rule",
     "search_example_curations",
     "get_curation",
 }

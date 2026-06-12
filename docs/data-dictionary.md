@@ -68,6 +68,13 @@ Adapter output for the sibling app: `name`, `version`, `source`, `schema_hash`,
 | `evidence_categories` | Flattened category tree (parent_id, points, range, cap, citation, json). |
 | `glossary` | Defined terms + citation. |
 | `curations` + `curations_fts` | Scraped ClinGen curations + FTS5 index. |
+| `chunk_rule_links` | **Annotation**: full-text chunk → rule cross-links (`target_type` = classification/category/glossary, `target_id`, `method`). |
+| `chunk_entities` | **Annotation**: biomedical IDs per chunk (`entity_type` = PMID/HPO/MONDO/OMIM/HGNC, `entity_value`). |
+
+Annotations are surfaced via the store/MCP: `search_sop` results carry
+`rule_links` + `entities`, and `get_sop_text_for_rule(rule_id)` is the reverse
+lookup (e.g. `genetic.segregation` or `definitive` → the cited prose that
+explains it).
 
 ## `Curation` (`data/curations/*.json`)
 

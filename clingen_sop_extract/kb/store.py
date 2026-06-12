@@ -59,7 +59,40 @@ class KnowledgeBase:
             params.append(kind)
         sql += " ORDER BY score LIMIT ?"
         params.append(limit)
-        return [dict(r) for r in self._conn.execute(sql, params).fetchall()]
+        results = [dict(r) for r in self._conn.execute(sql, params).fetchall()]
+        for r in results:
+            ann = self.annotations(r["id"])
+            r["rule_links"] = ann["rule_links"]
+            r["entities"] = ann["entities"]
+        return results
+
+    def annotations(self, chunk_id: str) -> dict[str, Any]:
+        """Return the rule links and biomedical entities annotated on a chunk."""
+        links = [
+            dict(r)
+            for r in self._conn.execute(
+                "SELECT target_type, target_id, method FROM chunk_rule_links WHERE chunk_id = ?",
+                (chunk_id,),
+            ).fetchall()
+        ]
+        entities = [
+            dict(r)
+            for r in self._conn.execute(
+                "SELECT entity_type, entity_value FROM chunk_entities WHERE chunk_id = ?",
+                (chunk_id,),
+            ).fetchall()
+        ]
+        return {"rule_links": links, "entities": entities}
+
+    def text_for_rule(self, target_id: str, *, limit: int = 10) -> list[dict[str, Any]]:
+        """Reverse lookup: SOP chunks annotated as discussing a given rule/classification id."""
+        rows = self._conn.execute(
+            "SELECT c.id, c.kind, c.title, c.citation, substr(c.text,1,400) AS excerpt, l.method "
+            "FROM chunk_rule_links l JOIN chunks c ON c.id = l.chunk_id "
+            "WHERE l.target_id = ? ORDER BY c.page_start LIMIT ?",
+            (target_id, limit),
+        ).fetchall()
+        return [dict(r) for r in rows]
 
     def classifications(self) -> list[dict[str, Any]]:
         rows = self._conn.execute(

@@ -198,12 +198,14 @@ def build_kb(version: str, *, settings: Settings | None = None) -> Path:
             )
 
         rules_path = settings.rules_path(version)
+        rs: SopRuleSet | None = None
         n_cat = 0
         if rules_path.exists():
             rs = SopRuleSet.model_validate_json(rules_path.read_text(encoding="utf-8"))
             _insert_rules(conn, rs)
             n_cat = len(rs.all_categories())
 
+        n_links, n_entities = _annotate_chunks(conn, chunks, rs)
         n_cur = _insert_curations(conn, settings)
 
         for k, val in {
@@ -213,11 +215,46 @@ def build_kb(version: str, *, settings: Settings | None = None) -> Path:
             "chunks": str(len(chunks)),
             "categories": str(n_cat),
             "curations": str(n_cur),
+            "rule_links": str(n_links),
+            "entities": str(n_entities),
         }.items():
             conn.execute("INSERT OR REPLACE INTO meta (key, value) VALUES (?,?)", (k, val))
         conn.commit()
     finally:
         conn.close()
 
-    logger.info("kb_built", version=version, path=str(db_path), chunks=len(chunks), curations=n_cur)
+    logger.info(
+        "kb_built",
+        version=version,
+        path=str(db_path),
+        chunks=len(chunks),
+        curations=n_cur,
+        rule_links=n_links,
+        entities=n_entities,
+    )
     return db_path
+
+
+def _annotate_chunks(
+    conn: sqlite3.Connection, chunks: list[Chunk], rs: SopRuleSet | None
+) -> tuple[int, int]:
+    """Link chunks to rules and tag biomedical entities; return (n_links, n_entities)."""
+    from clingen_sop_extract.kb.annotate import annotate_chunk
+
+    n_links = n_entities = 0
+    for ch in chunks:
+        entities, links = annotate_chunk(ch, rs)
+        for etype, val in entities:
+            conn.execute(
+                "INSERT INTO chunk_entities (chunk_id, entity_type, entity_value) VALUES (?,?,?)",
+                (ch.id, etype, val),
+            )
+            n_entities += 1
+        for ttype, tid, method in links:
+            conn.execute(
+                "INSERT INTO chunk_rule_links (chunk_id, target_type, target_id, method) "
+                "VALUES (?,?,?,?)",
+                (ch.id, ttype, tid, method),
+            )
+            n_links += 1
+    return n_links, n_entities
