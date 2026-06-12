@@ -1,0 +1,57 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+MANIFEST
+
+# Test / coverage / type caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+.env.local
+*.local
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Agent local state
+.claude/settings.local.json
+.claude/.local/
+CLAUDE.local.md
+
+# ---- Project data artifacts ----
+# Keep the source-of-truth raw SOP PDFs and the committed rule/curation outputs,
+# but ignore large/regenerable interim parser products and built databases.
+data/sop/**/interim/
+data/sop/**/markdown/
+data/sop/**/figures/
+data/sop/**/tables/
+data/sop/**/chunks.jsonl
+data/**/*.sqlite
+data/**/*.sqlite-*
+data/cache/
+
+# Playwright browser state / traces
+.playwright-mcp/
+playwright-report/
+test-results/

@@ -1,0 +1,4 @@
+# Per-file line budget exceptions (path:ceiling). Default cap is 600 lines.
+# Grandfather oversized files here with their CURRENT line count as the ceiling;
+# they may shrink but never grow. Removing an entry after a split is the goal.
+# See AGENTS.md "File Size Discipline".
