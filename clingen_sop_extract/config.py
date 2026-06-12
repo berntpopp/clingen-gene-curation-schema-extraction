@@ -83,6 +83,11 @@ class Settings(BaseSettings):
     def figures_dir(self, version: str) -> Path:
         return self.sop_dir(version) / "figures"
 
+    def figure_descriptions_path(self, version: str) -> Path:
+        # Committed sidecar (outside the gitignored figures/ dir) so vision
+        # descriptions persist even when the parse artifacts are regenerated.
+        return self.sop_dir(version) / "figure_descriptions.json"
+
     def tables_dir(self, version: str) -> Path:
         return self.sop_dir(version) / "tables"
 

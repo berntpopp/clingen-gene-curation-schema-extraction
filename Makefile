@@ -55,6 +55,8 @@ pipeline: ## Run full SOP pipeline for VERSION (default v12)
 	$(UV) run clingen-sop pipeline --version $(or $(VERSION),v12)
 parse: ## Parse SOP PDF -> document/markdown/tables/figures
 	$(UV) run clingen-sop parse --version $(or $(VERSION),v12)
+describe: ## Vision-describe figures (alt-text for RAG; needs ANTHROPIC_API_KEY)
+	$(UV) run clingen-sop describe --version $(or $(VERSION),v12)
 chunk: ## Chunk a parsed SOP into RAG units
 	$(UV) run clingen-sop chunk --version $(or $(VERSION),v12)
 extract: ## LLM rule extraction -> rules JSON

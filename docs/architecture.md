@@ -48,6 +48,7 @@ scrape-examples (ClinGen API / Playwright) ──────────→ eva
 |-----------|-------------------------------------|----------------|
 | acquire   | `acquire.py`                        | URL → `raw/sop_<v>.pdf` + `manifest.json` (sha256, retrieved_at) |
 | parse     | `parsing/` (`pymupdf_parser`, `sections`, `tables`, `figures`) | PDF → `Document` JSON + markdown + `tables/*.json` + `figures/*.png` |
+| describe  | `extraction/describe.py`            | figure images → vision alt-text in `figure_descriptions.json` + `Document` |
 | chunk     | `chunking/chunker.py`               | `Document` → `chunks.jsonl` (stable ids, provenance) |
 | extract   | `extraction/` (`llm`, `prompts`, `extractor`, `adapter`) | text + matrix images → `rules/sop_<v>.rules.json` + `*.gene_curator.json` |
 | build-kb  | `kb/` (`schema`, `builder`, `store`) | chunks + rules + curations → `sop_kb_<v>.sqlite` |
@@ -85,6 +86,12 @@ committed so the contract — and its evolution — is diffable.
 - **Provenance on every rule.** Each value cites the SOP page, section path, or
   figure, plus a short verbatim quote — making the rule set auditable and the RAG
   answers groundable.
+- **Figures are described, not just rendered.** pymupdf4llm leaves "picture
+  omitted" placeholders, so the `describe` stage runs the vision model over every
+  figure image (workflow diagram, pedigrees, example panels, matrices) to produce
+  retrievable alt-text. Descriptions persist in a committed
+  `figure_descriptions.json` sidecar (re-applied on re-parse), so they survive
+  even when the parse artifacts are regenerated without an API key.
 - **`claude-opus-4-8` default model.** Vision-capable, 1M context, no special
   data-retention requirement; overridable via `CLINGEN_SOP_LLM_MODEL`.
 

@@ -64,6 +64,9 @@ class Figure(BaseModel):
     is_matrix: bool = Field(
         default=False, description="True for scoring matrices (vision targets)."
     )
+    description: str | None = Field(
+        default=None, description="Vision-generated description of the figure (alt-text for RAG)."
+    )
     bbox: BBox | None = None
 
 

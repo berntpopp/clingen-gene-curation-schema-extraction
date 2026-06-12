@@ -132,14 +132,17 @@ class Chunker:
             label = fig.label or fig.id
             descriptor = "scoring matrix" if fig.is_matrix else "figure"
             caption = fig.caption or ""
-            text = f"{label}: {caption}".strip(": ") or f"{label} ({descriptor})"
+            head = f"{label}: {caption}".strip(": ") or f"{label} ({descriptor})"
+            # Prefer the vision description for retrieval; fall back to caption only.
+            body = fig.description or f"[{descriptor}, see image]"
+            text = f"{head}\n{body}" if fig.description else f"{head} {body}"
             out.append(
                 Chunk(
                     id=f"{version}:figure:{fig.id}",
                     sop_version=version,
                     kind="figure",
                     title=label,
-                    text=f"{text} [{descriptor}, see image]",
+                    text=text,
                     section_path=path,
                     page_start=fig.page,
                     figure_id=fig.id,

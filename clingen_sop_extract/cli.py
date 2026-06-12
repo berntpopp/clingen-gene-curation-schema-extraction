@@ -73,6 +73,15 @@ def extract(version: VersionOpt = "v12") -> None:
     typer.echo(f"Wrote rules: {out}")
 
 
+@app.command()
+def describe(version: VersionOpt = "v12") -> None:
+    """Vision-describe figures (alt-text for RAG) into document.json + sidecar (needs ANTHROPIC_API_KEY)."""
+    from clingen_sop_extract.pipeline import run_describe
+
+    n = run_describe(version)
+    typer.echo(f"Described {n} figures.")
+
+
 @app.command("build-kb")
 def build_kb(version: VersionOpt = "v12") -> None:
     """Build the SQLite RAG knowledge base."""
@@ -87,14 +96,18 @@ def pipeline(
     version: VersionOpt = "v12",
     url: Annotated[str | None, typer.Option(help="PDF URL if not cached.")] = None,
     skip_extract: Annotated[bool, typer.Option(help="Skip the LLM extraction stage.")] = False,
+    describe: Annotated[
+        bool, typer.Option(help="Also vision-describe figures (needs ANTHROPIC_API_KEY).")
+    ] = False,
 ) -> None:
-    """Run parse -> chunk -> (extract) -> build-kb end to end."""
+    """Run parse -> (describe) -> chunk -> (extract) -> build-kb end to end."""
     from clingen_sop_extract.pipeline import run_pipeline
 
     run_pipeline(
         version,
         url=url or (SOP_V12_URL if version == "v12" else None),
         extract=not skip_extract,
+        describe=describe,
     )
     typer.echo(f"Pipeline complete for {version}.")
 

@@ -48,10 +48,11 @@ scrape-examples (ClinGen API / Playwright) ────────────�
 | Stage          | Input                    | Output                                              |
 |----------------|--------------------------|-----------------------------------------------------|
 | `parse`        | `sop_<v>.pdf`            | `Document` JSON, markdown, `tables/*.json`, `figures/*.png` |
+| `describe`     | figure images (vision)   | figure alt-text in `figure_descriptions.json` + `Document` |
 | `chunk`        | `Document`               | `chunks.jsonl` (stable IDs + provenance)            |
 | `extract`      | text + matrix images     | `rules/sop_<v>.rules.json` (`SopRuleSet`)           |
-| `build-kb`     | chunks + tables + rules  | `sop_kb.sqlite` (FTS5 + optional vectors)           |
-| `scrape`       | ClinGen API              | `curations/*.json`                                  |
+| `build-kb`     | chunks + tables + rules  | `sop_kb.sqlite` (FTS5, rule/entity annotations)     |
+| `scrape`       | ClinGen API + Playwright | `curations/*.json` (structured scoring tables)      |
 
 ## Quickstart
 
@@ -59,6 +60,7 @@ scrape-examples (ClinGen API / Playwright) ────────────�
 make install                 # uv sync --all-extras --group dev
 make schemas                 # export JSON Schemas to schemas/
 make parse VERSION=v12       # PDF -> document/markdown/tables/figures
+make describe VERSION=v12    # vision alt-text for figures (needs ANTHROPIC_API_KEY)
 make chunk VERSION=v12       # -> chunks.jsonl
 make extract VERSION=v12     # LLM rule extraction (needs ANTHROPIC_API_KEY)
 make build-kb VERSION=v12    # -> SQLite knowledge base

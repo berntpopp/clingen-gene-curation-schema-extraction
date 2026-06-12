@@ -37,6 +37,13 @@ def run_parse(
         settings.raw_pdf_path(version), source, figures_dir=settings.figures_dir(version)
     )
 
+    # Re-apply any committed vision figure descriptions so they survive re-parsing.
+    from clingen_sop_extract.extraction.describe import apply_sidecar
+
+    applied = apply_sidecar(doc, version, settings=settings)
+    if applied:
+        logger.info("figure_descriptions_applied", version=version, count=applied)
+
     _write_json(settings.document_path(version), doc.model_dump(mode="json"))
 
     # Per-table JSON for downstream/manual inspection.
@@ -104,6 +111,16 @@ def run_extract(version: str, *, settings: Settings | None = None) -> Path:
     return out
 
 
+def run_describe(version: str, *, settings: Settings | None = None) -> int:
+    """Vision-describe figures into document.json + sidecar (lazy import; needs LLM)."""
+    from clingen_sop_extract.extraction.describe import describe_figures
+
+    settings = settings or get_settings()
+    descriptions = describe_figures(version, settings=settings)
+    logger.info("describe_done", version=version, figures=len(descriptions))
+    return len(descriptions)
+
+
 def run_build_kb(version: str, *, settings: Settings | None = None) -> Path:
     """Build the SQLite RAG knowledge base (lazy import)."""
     from clingen_sop_extract.kb.builder import build_kb
@@ -115,11 +132,18 @@ def run_build_kb(version: str, *, settings: Settings | None = None) -> Path:
 
 
 def run_pipeline(
-    version: str, *, settings: Settings | None = None, url: str | None = None, extract: bool = True
+    version: str,
+    *,
+    settings: Settings | None = None,
+    url: str | None = None,
+    extract: bool = True,
+    describe: bool = False,
 ) -> None:
-    """Run parse -> chunk -> (extract) -> build-kb."""
+    """Run parse -> (describe) -> chunk -> (extract) -> build-kb."""
     settings = settings or get_settings()
     run_parse(version, settings=settings, url=url)
+    if describe:
+        run_describe(version, settings=settings)
     run_chunk(version, settings=settings)
     if extract:
         run_extract(version, settings=settings)
